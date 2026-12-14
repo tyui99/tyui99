@@ -2,11 +2,12 @@
 <p align="center"><img src="assets/focus.svg" width="680" alt="Human–AI interaction · Multimodal learning · Efficient AI systems"></p>
 <p align="center"><a href="https://tyui99.github.io/">学术主页</a> · <a href="https://scholar.google.com/citations?user=4BDSTP8AAAAJ">Scholar</a> · <a href="https://tyui99.github.io/files/Jiachi_ZHANG_CV.pdf">简历</a> · <a href="mailto:jingzhizhang569@gmail.com">邮箱</a> · <a href="README.md">English</a></p>
 
-朋友们叫我 **Jacky**。我在华南理工大学读信息工程，喜欢研究人怎么协作，也想弄清 AI 怎么才能帮上忙，又不打扰人。
+我是**华南理工大学信息工程专业**本科生（2023–2027），目前在**中国科学院深圳先进技术研究院**和<strong>香港中文大学（深圳）</strong>担任访问研究实习生。
 
-- 🎙️ 排练时有用的一句提醒，开拍后可能毁掉一条镜头。**AI 怎样判断何时开口？**
-- 🛠️ 我也关心模型在真实设备上跑得怎么样，从眼镜端的语音交互到海光 DCU 上的推理。
-- 🎵 我带过学院艺术团，爱唱方大同的歌，也常打篮球和乒乓球。
+我关注**高效 AI 与流式多模态理解**。当眼镜不断传来画面和声音，算力又有限时，AI 该记住什么、何时更新记忆，才能在需要时及时帮上忙？
+
+- 🔬 在中科院深圳先进院，我研究轻量化医学图像分割与预测结果细化。在港中大（深圳），我参与孤独症儿童多模态行为评估研究。
+- 🎵 喜欢方大同，也爱唱歌。是库里的球迷，平时打篮球和乒乓球。
 
 #### 项目
 
@@ -20,29 +21,6 @@
 <td><b><a href="https://github.com/tyui99/k100-omni-asr">Omni ASR</a></b><br>在海光 DCU 上用 SGLang-Omni 跑通 Qwen3-ASR，对比前缀缓存开关对输入量的影响。<br><a href="https://github.com/tyui99/k100-omni-asr/blob/main/docs/reproduction.md">复现</a> · <a href="https://github.com/tyui99/k100-omni-asr/blob/main/results/README.md">实测数据</a></td>
 </tr>
 </table>
-
-<details>
-<summary>展开看导演台和眼镜如何配合</summary>
-
-![从派单到确认的双端模拟演示](https://raw.githubusercontent.com/tyui99/SceneSync/main/docs/readme/flow-zh.webp)
-
-助手根据任务记录区分「还没拍」和「已回图、等核验」。最后由导演决定是否通过。[查看实现](https://github.com/tyui99/SceneSync)
-
-</details>
-
-<details>
-<summary>展开看缓存对照和测量边界</summary>
-
-同一张 K500SM_AI，同一段 4.62 秒音频。每组预热一次，再顺序请求十次。
-
-| 前缀缓存 | 每次新增输入 token | 耗时中位数 |
-| --- | ---: | ---: |
-| 开启 | 1 | 559.5 ms |
-| 关闭 | 78 | 551.2 ms |
-
-单一样本、固定顺序，无法据此判断普遍的加速效果。[逐次计时](https://github.com/tyui99/k100-omni-asr/blob/main/results/nocache.json)
-
-</details>
 
 #### 研究
 

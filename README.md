@@ -2,11 +2,12 @@
 <p align="center"><img src="assets/focus.svg" width="680" alt="Human–AI interaction · Multimodal learning · Efficient AI systems"></p>
 <p align="center"><a href="https://tyui99.github.io/">Homepage</a> · <a href="https://scholar.google.com/citations?user=4BDSTP8AAAAJ">Scholar</a> · <a href="https://tyui99.github.io/files/Jiachi_ZHANG_CV.pdf">CV</a> · <a href="mailto:jingzhizhang569@gmail.com">Email</a> · <a href="README.zh-CN.md">中文</a></p>
 
-My friends call me **Jacky**. I study Information Engineering at **South China University of Technology**.
+I’m an Information Engineering undergraduate at **South China University of Technology** (2023–2027) and a visiting research intern at both **SIAT, Chinese Academy of Sciences** and **The Chinese University of Hong Kong, Shenzhen**.
 
-- 🎙️ A useful reminder during rehearsal can ruin a take. **How can AI tell when to speak up?**
-- 🛠️ I work on that question across the stack, from voice interfaces on glasses to inference on new hardware.
-- 🎵 I used to lead a student art troupe. I sing along to Khalil Fong and play basketball and table tennis.
+I’m interested in **efficient AI and streaming multimodal understanding**. When smart glasses stream audio and video on a limited compute budget, what should an assistant remember, and when should it update that memory to help in real time?
+
+- 🔬 At SIAT, I study lightweight medical image segmentation and prediction refinement. At CUHK-Shenzhen, I contribute to research on multimodal behavioral assessment for autistic children.
+- 🎵 I love Khalil Fong’s music and enjoy singing. I’m a Steph Curry fan and play basketball and table tennis.
 
 #### Projects
 
@@ -20,29 +21,6 @@ My friends call me **Jacky**. I study Information Engineering at **South China U
 <td><b><a href="https://github.com/tyui99/k100-omni-asr">Omni ASR</a></b><br>Qwen3-ASR on a Hygon DCU with a prefix cache comparison.<br><a href="https://github.com/tyui99/k100-omni-asr/blob/main/docs/reproduction.md">Setup</a> · <a href="https://github.com/tyui99/k100-omni-asr/blob/main/results/README.md">Measurements</a></td>
 </tr>
 </table>
-
-<details>
-<summary>See both sides of a prop reset</summary>
-
-![Simulated director and glasses views, from dispatch to approval](https://raw.githubusercontent.com/tyui99/SceneSync/main/docs/readme/flow-en.webp)
-
-The assistant uses task history to distinguish a missing photo from one waiting for approval. The director makes the final call. [Explore the implementation](https://github.com/tyui99/SceneSync#how-it-works)
-
-</details>
-
-<details>
-<summary>Inspect the measurements and limits</summary>
-
-Each configuration used one warm-up and ten sequential requests for the same 4.62-second clip on one K500SM_AI.
-
-| Prefix cache | New input tokens per request | Median latency |
-| --- | ---: | ---: |
-| On | 1 | 559.5 ms |
-| Off | 78 | 551.2 ms |
-
-One clip and a fixed run order cannot establish a general speedup. [Raw timings](https://github.com/tyui99/k100-omni-asr/blob/main/results/nocache.json)
-
-</details>
 
 #### Research
 
