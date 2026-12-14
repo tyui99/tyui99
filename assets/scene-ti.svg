@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="274" viewBox="0 0 540 274">
+<style>
+text{font-family:"Helvetica Neue",Arial,sans-serif;fill:#f4f7fa;font-weight:600}
+.m{font: 19px Menlo,monospace;letter-spacing:1px;fill:#a9bbcc}
+@media(prefers-reduced-motion:no-preference){
+#rotor{transform-origin:816px 214px;animation:spin 180s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+}
+</style>
+<defs>
+<linearGradient id="metal" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0%" stop-color="#202e40"/><stop offset="8%" stop-color="#94acc1"/><stop offset="17%" stop-color="#bfd0df"/><stop offset="24%" stop-color="#8195ad"/><stop offset="30%" stop-color="#354358"/><stop offset="38%" stop-color="#111923"/><stop offset="47%" stop-color="#415670"/><stop offset="54%" stop-color="#e6f3ff"/><stop offset="59%" stop-color="#91adcb"/><stop offset="68%" stop-color="#304056"/><stop offset="80%" stop-color="#0b1019"/><stop offset="91%" stop-color="#a3bdd7"/><stop offset="100%" stop-color="#7c90ac"/>
+</linearGradient>
+<radialGradient id="bg" cx=".76" cy=".42" r=".76"><stop stop-color="#2b4159"/><stop offset=".54" stop-color="#101925"/><stop offset="1" stop-color="#090e15"/></radialGradient>
+<radialGradient id="lens" cx=".4" cy=".25"><stop stop-color="#5883ac"/><stop offset=".33" stop-color="#183251"/><stop offset=".76" stop-color="#06101d"/><stop offset="1" stop-color="#152337"/></radialGradient>
+</defs>
+<svg x="0" width="530" height="274" overflow="hidden"><rect width="530" height="274" fill="url(#bg)"/><g transform="translate(474 147) rotate(-28) scale(.88 1)"><circle r="207" fill="#080d14" stroke="url(#metal)" stroke-width="5"/><circle r="196" fill="#080d14" stroke="url(#metal)" stroke-width="3"/><circle r="185" fill="#080d14" stroke="url(#metal)" stroke-width="12"/><circle r="170" fill="#080d14" stroke="url(#metal)" stroke-width="2"/><circle r="150" fill="#080d14" stroke="url(#metal)" stroke-width="6"/><circle r="140" fill="#080d14" stroke="url(#metal)" stroke-width="1"/><circle r="132" fill="#080d14" stroke="url(#metal)" stroke-width="2"/><circle r="119" fill="#080d14" stroke="url(#metal)" stroke-width="4"/><circle r="110" fill="#080d14" stroke="url(#metal)" stroke-width="1"/><circle r="96" fill="#080d14" stroke="url(#metal)" stroke-width="3"/><circle r="160" fill="none" stroke="#8fa6bd" stroke-width="8" stroke-dasharray="1 4"/><circle r="91" fill="url(#lens)"/><path transform="rotate(0)" d="M0 -89Q-62 -37 -35 31L-26 22Q-45 -45 0 -89" fill="#56708b" opacity=".46"/><path transform="rotate(36)" d="M0 -89Q-62 -37 -35 31L-26 22Q-45 -45 0 -89" fill="#56708b" opacity=".46"/><path transform="rotate(72)" d="M0 -89Q-62 -37 -35 31L-26 22Q-45 -45 0 -89" fill="#56708b" opacity=".46"/><path transform="rotate(108)" d="M0 -89Q-62 -37 -35 31L-26 22Q-45 -45 0 -89" fill="#56708b" opacity=".46"/><path transform="rotate(144)" d="M0 -89Q-62 -37 -35 31L-26 22Q-45 -45 0 -89" fill="#56708b" opacity=".46"/><path transform="rotate(180)" d="M0 -89Q-62 -37 -35 31L-26 22Q-45 -45 0 -89" fill="#56708b" opacity=".46"/><path transform="rotate(216)" d="M0 -89Q-62 -37 -35 31L-26 22Q-45 -45 0 -89" fill="#56708b" opacity=".46"/><path transform="rotate(252)" d="M0 -89Q-62 -37 -35 31L-26 22Q-45 -45 0 -89" fill="#56708b" opacity=".46"/><path transform="rotate(288)" d="M0 -89Q-62 -37 -35 31L-26 22Q-45 -45 0 -89" fill="#56708b" opacity=".46"/><path transform="rotate(324)" d="M0 -89Q-62 -37 -35 31L-26 22Q-45 -45 0 -89" fill="#56708b" opacity=".46"/><circle r="38" fill="#050913"/><circle r="29" fill="url(#lens)"/><ellipse cx="-17" cy="-42" rx="27" ry="9" fill="#c3e9ff" opacity=".38"/><circle cx="-147" cy="-90" r="5" fill="#ff693c"/></g>
+<text class="m" x="28" y="45" style="fill:#ff8458">01 /</text>
+<text x="25" y="117" font-size="49" letter-spacing="-2.6">SceneSync</text>
+<text x="28" y="155" style="font-size:21px;font-weight:400;fill:#b9cada">Smart glasses on set</text>
+<path d="M30 244l24 -24m-22 0h22v22" fill="none" stroke="#d6e2ef" stroke-width="3"/></svg></svg>
