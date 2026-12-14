@@ -1,18 +1,21 @@
-[![Jiachi Zhang — Efficient AI and multimodal systems](assets/cover-ti.svg)](https://tyui99.github.io/)
+[![Jiachi Zhang · Efficient AI and multimodal systems](assets/cover.svg)](https://tyui99.github.io/)
 
-I’m **Jacky**, an information engineering student at **South China University of Technology**. I build tools for real-time video and speech and study how to make vision models more efficient.
+I’m **Jacky**, an Information Engineering student at **South China University of Technology**. I work on efficient vision models, speech recognition and wearable AI.
 
-[Portfolio ↗](https://tyui99.github.io/)　 [Google Scholar ↗](https://scholar.google.com/citations?user=4BDSTP8AAAAJ)　 [Email ↗](mailto:jingzhizhang569@gmail.com)
+[Academic homepage ↗](https://tyui99.github.io/)　[Scholar ↗](https://scholar.google.com/citations?user=4BDSTP8AAAAJ)　[CV ↓](https://tyui99.github.io/files/Jiachi_ZHANG_CV.pdf)　[Email ↗](mailto:jingzhizhang569@gmail.com)
 
-<a href="https://github.com/tyui99/SceneSync"><img src="assets/scene-ti.svg" width="50%" alt="SceneSync — smart glasses for film crews"></a><a href="https://github.com/tyui99/k100-omni-asr"><img src="assets/asr-ti.svg" width="50%" alt="Omni ASR — speech recognition on Hygon DCUs"></a>
+<a href="https://github.com/tyui99/SceneSync"><img src="assets/scene.svg" width="50%" alt="SceneSync · Film continuity with Rokid smart glasses"></a><a href="https://github.com/tyui99/k100-omni-asr"><img src="assets/asr.webp" width="50%" alt="Omni ASR · Qwen3-ASR on a Hygon DCU"></a>
 
-**01　[SceneSync](https://github.com/tyui99/SceneSync)** · Directors can point out props in a crew member’s live feed from smart glasses. [Try the demo ↗](https://tyui99.github.io/SceneSync/)
+**01　[SceneSync](https://github.com/tyui99/SceneSync)**　[43-second video ↗](https://www.bilibili.com/video/BV12NCyzfEof/) · [Live demo ↗](https://tyui99.github.io/SceneSync/)<br>
+A director marks a prop in a live feed. The crew member hears the instruction through smart glasses and sends back a photo.
 
-**02　[Omni ASR](https://github.com/tyui99/k100-omni-asr)** · I ran Qwen3-ASR on a Hygon DCU with SGLang-Omni. [Patches](https://github.com/tyui99/k100-omni-asr/blob/main/docs/patches.md) / [Results ↗](https://github.com/tyui99/k100-omni-asr/blob/main/results/README.md)
+**02　[Omni ASR](https://github.com/tyui99/k100-omni-asr)**　[Setup ↗](https://github.com/tyui99/k100-omni-asr/blob/main/docs/reproduction.md) · [Measurements ↗](https://github.com/tyui99/k100-omni-asr/blob/main/results/README.md)<br>
+I ran Qwen3-ASR with SGLang-Omni on a Hygon DCU and traced how prefix caching changes the work done on repeated audio.
 
 ### Selected research
 
-I built two small modules that refine the outlines of polyps in colonoscopy images.
+**[RIGS-Refiner](https://arxiv.org/abs/2607.03058)**　 APSIPA ASC 2026 · **Oral**　 [Code ↗](https://github.com/tyui99/RIGS-Refiner)<br>
+A **519-parameter** module identifies which regions of a polyp segmentation mask need correction.
 
-**RIGS-Refiner** · 519 parameters · APSIPA ASC 2026, oral · [Paper](https://arxiv.org/abs/2607.03058) / [Code](https://github.com/tyui99/RIGS-Refiner)<br>
-**Gain-Aware Controller** · 189 parameters · ICONIP 2026 · [Paper](https://arxiv.org/abs/2607.03062) / [Code](https://github.com/tyui99/Gain-Aware-Prediction-Space-Recursive-Controller)
+**[Gain-Aware Controller](https://arxiv.org/abs/2607.03062)**　 ICONIP 2026　 [Code ↗](https://github.com/tyui99/Gain-Aware-Prediction-Space-Recursive-Controller)<br>
+A **189-parameter** controller uses prediction uncertainty to refine segmentation across seven backbone models.
