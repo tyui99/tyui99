@@ -13,11 +13,11 @@
 <table>
 <tr>
 <td width="49%"><a href="https://github.com/tyui99/SceneSync"><img src="assets/scenesync.webp" width="400" alt="SceneSync"></a></td>
-<td><b><a href="https://github.com/tyui99/SceneSync">SceneSync</a></b><br>导演在智能眼镜传回的实时画面上标注任务，场务边干活边问 AI「还有哪项没确认？」<br><a href="https://tyui99.github.io/SceneSync/">在线体验</a> · <a href="https://www.bilibili.com/video/BV12NCyzfEof/">43 秒实录</a></td>
+<td><b><a href="https://github.com/tyui99/SceneSync">SceneSync</a></b><br>通过智能眼镜共享第一视角，让 AI 帮现场与远端团队实时协作、交接任务。<br><a href="https://tyui99.github.io/SceneSync/">在线体验</a> · <a href="https://www.bilibili.com/video/BV12NCyzfEof/">43 秒实录</a></td>
 </tr>
 <tr>
 <td width="49%"><a href="https://github.com/tyui99/Glimiboo"><img src="assets/glimiboo.svg" width="400" alt="Glimiboo"></a></td>
-<td><b><a href="https://github.com/tyui99/Glimiboo/blob/main/README.zh-CN.md">Glimiboo</a></b><br>把屏幕上的难题指给 AI 看，让它做一个能拖动参数、边试边问的交互实验。</td>
+<td><b><a href="https://github.com/tyui99/Glimiboo/blob/main/README.zh-CN.md">Glimiboo</a></b><br>让多模态 AI 把对话中的想法变成可以动手验证、反复修改的交互作品。</td>
 </tr>
 </table>
 

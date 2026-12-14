@@ -13,11 +13,11 @@ I like turning research ideas into tools people can use. I’m especially curiou
 <table>
 <tr>
 <td width="49%"><a href="https://github.com/tyui99/SceneSync"><img src="assets/scenesync.webp" width="400" alt="SceneSync"></a></td>
-<td><b><a href="https://github.com/tyui99/SceneSync">SceneSync</a></b><br>Directors mark a live view from smart glasses. Crew can ask AI what still needs approval without putting down their tools.<br><a href="https://tyui99.github.io/SceneSync/">Live demo</a> · <a href="https://www.bilibili.com/video/BV12NCyzfEof/">43s video</a></td>
+<td><b><a href="https://github.com/tyui99/SceneSync">SceneSync</a></b><br>Smart glasses share a live first-person view while AI helps field and remote teams coordinate work and hand off tasks.<br><a href="https://tyui99.github.io/SceneSync/">Live demo</a> · <a href="https://www.bilibili.com/video/BV12NCyzfEof/">43s video</a></td>
 </tr>
 <tr>
 <td width="49%"><a href="https://github.com/tyui99/Glimiboo"><img src="assets/glimiboo.svg" width="400" alt="Glimiboo"></a></td>
-<td><b><a href="https://github.com/tyui99/Glimiboo">Glimiboo</a></b><br>Show AI where you’re stuck on screen, then explore its answer with sliders and follow-up questions.</td>
+<td><b><a href="https://github.com/tyui99/Glimiboo">Glimiboo</a></b><br>Multimodal AI turns ideas from a conversation into interactive prototypes you can explore and refine.</td>
 </tr>
 </table>
 
