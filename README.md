@@ -1,39 +1,44 @@
-<h2 align="center">Hi, I’m <a href="https://tyui99.github.io/">Jiachi Zhang</a> 👋</h2>
+<h2 align="center">你好，我是 <a href="https://tyui99.github.io/">张伽弛</a> 👋</h2>
 <p align="center"><img src="assets/focus.svg" width="680" alt="Human–AI interaction · Multimodal learning · Efficient AI systems"></p>
-<p align="center"><a href="https://tyui99.github.io/">Homepage</a> · <a href="https://scholar.google.com/citations?user=4BDSTP8AAAAJ">Scholar</a> · <a href="https://tyui99.github.io/files/Jiachi_ZHANG_CV.pdf">CV</a> · <a href="mailto:jingzhizhang569@gmail.com">Email</a> · <a href="README.zh-CN.md">中文</a></p>
+<p align="center"><a href="https://tyui99.github.io/">学术主页</a> · <a href="https://scholar.google.com/citations?user=4BDSTP8AAAAJ">Scholar</a> · <a href="https://tyui99.github.io/files/Jiachi_ZHANG_CV.pdf">简历</a> · <a href="mailto:jingzhizhang569@gmail.com">邮箱</a> · <a href="README.en.md">English</a></p>
 
-I study Information Engineering at **South China University of Technology**. My interests span **efficient AI, multimodal understanding, and human–AI interaction**.
+我在**华南理工大学**读信息工程，关注**高效 AI、多模态理解与人机交互**。
 
-I like turning research ideas into tools people can use. I’m especially curious about how AI can make sense of changing environments and fit naturally into everyday work.
+我喜欢把研究中的想法做成能用的工具，尤其好奇 AI 如何理解不断变化的环境，自然地参与人的日常工作。
 
-🎵 I love Khalil Fong’s music and enjoy singing. I’m a Steph Curry fan and play basketball and table tennis.
+🎵 喜欢方大同，也爱唱歌。是库里的球迷，平时打篮球和乒乓球。
 
-#### Projects
+#### 交互应用
 
 <table>
 <tr>
 <td width="49%"><a href="https://github.com/tyui99/SceneSync"><img src="assets/scenesync.webp" width="400" alt="SceneSync"></a></td>
-<td><b><a href="https://github.com/tyui99/SceneSync">SceneSync</a></b><br>Rokid glasses relay cues and send photos back to the director.<br><a href="https://tyui99.github.io/SceneSync/">Live demo</a> · <a href="https://www.bilibili.com/video/BV12NCyzfEof/">43s video</a></td>
+<td><b><a href="https://github.com/tyui99/SceneSync">SceneSync</a></b><br>导演在眼镜实时画面里标出道具，场务通过语音追问并拍照回传。<br><a href="https://tyui99.github.io/SceneSync/">在线体验</a> · <a href="https://www.bilibili.com/video/BV12NCyzfEof/">43 秒实录</a></td>
 </tr>
 <tr>
-<td width="49%"><a href="https://github.com/tyui99/k100-omni-asr"><img src="assets/hygon.svg" width="400" alt="Omni ASR"></a></td>
-<td><b><a href="https://github.com/tyui99/k100-omni-asr">Omni ASR</a></b><br>Qwen3-ASR on a Hygon DCU with a prefix cache comparison.<br><a href="https://github.com/tyui99/k100-omni-asr/blob/main/docs/reproduction.md">Setup</a> · <a href="https://github.com/tyui99/k100-omni-asr/blob/main/results/README.md">Measurements</a></td>
+<td width="49%"><a href="https://github.com/tyui99/Glimiboo"><img src="assets/glimiboo.svg" width="400" alt="Glimiboo"></a></td>
+<td><b><a href="https://github.com/tyui99/Glimiboo/blob/main/README.zh-CN.md">Glimiboo</a></b><br>与助手对话，把想法变成可编辑的画布，逐步修改或撤销。</td>
 </tr>
 </table>
 
-#### Research
+#### 推理系统
 
-Both of my first-author papers explore how a few hundred parameters can refine medical image segmentation.
+<table>
+<tr>
+<td width="49%"><a href="https://github.com/tyui99/k100-omni-asr"><img src="assets/hygon.svg" width="400" alt="Omni ASR"></a></td>
+<td><b><a href="https://github.com/tyui99/k100-omni-asr">Omni ASR</a></b><br>在海光 DCU 上部署 Qwen3-ASR，分析语音识别推理性能。<br><a href="https://github.com/tyui99/k100-omni-asr/blob/main/docs/reproduction.md">复现</a> · <a href="https://github.com/tyui99/k100-omni-asr/blob/main/results/README.md">实测数据</a></td>
+</tr>
+</table>
+
+#### 研究论文
 
 <p align="center"><a href="https://tyui99.github.io/#research"><img width="510" src="assets/research.svg" alt="Mask refinement · schematic animation"></a></p>
 
-**RIGS-Refiner** · APSIPA ASC 2026 · **Oral**<br>
-A 519-parameter module identifies which regions of a polyp segmentation mask need correction. [Paper ↗](https://arxiv.org/abs/2607.03058) · [Code ↗](https://github.com/tyui99/RIGS-Refiner) · [Figure ↗](https://tyui99.github.io/images/research/rigs-refiner.jpg)
+**RIGS-Refiner** · APSIPA ASC 2026 · **口头报告** · [论文 ↗](https://arxiv.org/abs/2607.03058) · [代码 ↗](https://github.com/tyui99/RIGS-Refiner)
 
-**Gain-Aware Controller** · ICONIP 2026<br>
-A 189-parameter controller uses prediction uncertainty to refine segmentation across seven backbone models. [Paper ↗](https://arxiv.org/abs/2607.03062) · [Code ↗](https://github.com/tyui99/Gain-Aware-Prediction-Space-Recursive-Controller) · [Figure ↗](https://tyui99.github.io/images/research/gain-aware.png)
+**Gain-Aware Controller** · ICONIP 2026 · [论文 ↗](https://arxiv.org/abs/2607.03062) · [代码 ↗](https://github.com/tyui99/Gain-Aware-Prediction-Space-Recursive-Controller)
 
-#### About
+#### 关于我
 
-I’d love to hear about the tools you build, especially the moments when you wish they’d get out of the way.<br>
-[Email](mailto:jingzhizhang569@gmail.com) · [LinkedIn](https://www.linkedin.com/in/jiachi-zhang-8946b8388/)
+欢迎来聊交互智能、开源项目，或者你在片场遇到的协作难题。<br>
+ [联系我](mailto:jingzhizhang569@gmail.com) · [LinkedIn](https://www.linkedin.com/in/jiachi-zhang-8946b8388/)
