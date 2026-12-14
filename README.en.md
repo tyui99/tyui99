@@ -17,7 +17,7 @@ I like turning research ideas into tools people can use. I’m especially curiou
 </tr>
 <tr>
 <td width="49%"><a href="https://github.com/tyui99/Glimiboo"><img src="assets/glimiboo.svg" width="400" alt="Glimiboo"></a></td>
-<td><b><a href="https://github.com/tyui99/Glimiboo">Glimiboo</a></b><br>Multimodal AI turns ideas from a conversation into interactive prototypes you can explore and refine.</td>
+<td><b><a href="https://github.com/tyui99/Glimiboo">Glimiboo</a></b><br>A real-time, full-duplex multimodal AI assistant that listens while speaking, follows your shared view and responds to interruptions.</td>
 </tr>
 </table>
 
@@ -32,7 +32,7 @@ I like turning research ideas into tools people can use. I’m especially curiou
 
 #### Research
 
-<p align="center"><a href="https://tyui99.github.io/#research"><img width="510" src="assets/research.svg" alt="Mask refinement · schematic animation"></a></p>
+<p align="center"><a href="https://tyui99.github.io/#research"><img width="510" src="assets/research.svg" alt="Research · Selected publications"></a></p>
 
 **RIGS-Refiner** · APSIPA ASC 2026 · **Oral** · [Paper ↗](https://arxiv.org/abs/2607.03058) · [Code ↗](https://github.com/tyui99/RIGS-Refiner)
 

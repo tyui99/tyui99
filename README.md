@@ -17,7 +17,7 @@
 </tr>
 <tr>
 <td width="49%"><a href="https://github.com/tyui99/Glimiboo"><img src="assets/glimiboo.svg" width="400" alt="Glimiboo"></a></td>
-<td><b><a href="https://github.com/tyui99/Glimiboo/blob/main/README.zh-CN.md">Glimiboo</a></b><br>让多模态 AI 把对话中的想法变成可以动手验证、反复修改的交互作品。</td>
+<td><b><a href="https://github.com/tyui99/Glimiboo/blob/main/README.zh-CN.md">Glimiboo</a></b><br>实时全双工多模态 AI 助手，能结合共享画面理解问题，边说边听，随时回应你的插话。</td>
 </tr>
 </table>
 
@@ -32,7 +32,7 @@
 
 #### 研究论文
 
-<p align="center"><a href="https://tyui99.github.io/#research"><img width="510" src="assets/research.svg" alt="Mask refinement · schematic animation"></a></p>
+<p align="center"><a href="https://tyui99.github.io/#research"><img width="510" src="assets/research.svg" alt="研究论文 · 前往学术主页"></a></p>
 
 **RIGS-Refiner** · APSIPA ASC 2026 · **口头报告** · [论文 ↗](https://arxiv.org/abs/2607.03058) · [代码 ↗](https://github.com/tyui99/RIGS-Refiner)
 

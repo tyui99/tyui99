@@ -3,7 +3,7 @@
 @keyframes float{50%{transform:translateY(-12px)}}@keyframes write{0%,100%{stroke-dashoffset:190}38%,80%{stroke-dashoffset:0}}</style>
 <rect width="960" height="252" fill="#131627"/>
 <text x="32" y="100" font-family="Helvetica Neue,Arial,sans-serif" font-size="83" font-weight="bold" letter-spacing="-5" fill="#f7f5ff">Glimiboo</text>
-<text x="38" y="181" font-family="monospace" font-size="22" fill="#b8a6ff">Voice + Canvas</text>
+<text x="38" y="181" font-family="monospace" font-size="22" fill="#b8a6ff">Full-duplex · Multimodal AI</text>
 <rect x="550" y="34" width="376" height="184" rx="18" stroke="#494568" fill="#21253b"/>
 <path d="M704 81h146m-146 24h87" stroke="#827da4" stroke-width="9" stroke-linecap="round"/>
 <path class="line" d="M706 167q25 -68 61 -14t56 -7t58 -11" fill="none" stroke="#7fe0d0" stroke-width="6" stroke-linecap="round" stroke-dasharray="270"/>
