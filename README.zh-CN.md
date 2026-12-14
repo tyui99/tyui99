@@ -2,12 +2,11 @@
 <p align="center"><img src="assets/focus.svg" width="680" alt="Human–AI interaction · Multimodal learning · Efficient AI systems"></p>
 <p align="center"><a href="https://tyui99.github.io/">学术主页</a> · <a href="https://scholar.google.com/citations?user=4BDSTP8AAAAJ">Scholar</a> · <a href="https://tyui99.github.io/files/Jiachi_ZHANG_CV.pdf">简历</a> · <a href="mailto:jingzhizhang569@gmail.com">邮箱</a> · <a href="README.md">English</a></p>
 
-我是**华南理工大学信息工程专业**本科生（2023–2027），目前在**中国科学院深圳先进技术研究院**和<strong>香港中文大学（深圳）</strong>担任访问研究实习生。
+我在**华南理工大学**读信息工程，关注**高效 AI、多模态理解与人机交互**。
 
-我关注**高效 AI 与流式多模态理解**。当眼镜不断传来画面和声音，算力又有限时，AI 该记住什么、何时更新记忆，才能在需要时及时帮上忙？
+我喜欢把研究中的想法做成能用的工具，尤其好奇 AI 如何理解不断变化的环境，自然地参与人的日常工作。
 
-- 🔬 在中科院深圳先进院，我研究轻量化医学图像分割与预测结果细化。在港中大（深圳），我参与孤独症儿童多模态行为评估研究。
-- 🎵 喜欢方大同，也爱唱歌。是库里的球迷，平时打篮球和乒乓球。
+🎵 喜欢方大同，也爱唱歌。是库里的球迷，平时打篮球和乒乓球。
 
 #### 项目
 

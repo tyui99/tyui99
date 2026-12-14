@@ -2,12 +2,11 @@
 <p align="center"><img src="assets/focus.svg" width="680" alt="Human–AI interaction · Multimodal learning · Efficient AI systems"></p>
 <p align="center"><a href="https://tyui99.github.io/">Homepage</a> · <a href="https://scholar.google.com/citations?user=4BDSTP8AAAAJ">Scholar</a> · <a href="https://tyui99.github.io/files/Jiachi_ZHANG_CV.pdf">CV</a> · <a href="mailto:jingzhizhang569@gmail.com">Email</a> · <a href="README.zh-CN.md">中文</a></p>
 
-I’m an Information Engineering undergraduate at **South China University of Technology** (2023–2027) and a visiting research intern at both **SIAT, Chinese Academy of Sciences** and **The Chinese University of Hong Kong, Shenzhen**.
+I study Information Engineering at **South China University of Technology**. My interests span **efficient AI, multimodal understanding, and human–AI interaction**.
 
-I’m interested in **efficient AI and streaming multimodal understanding**. When smart glasses stream audio and video on a limited compute budget, what should an assistant remember, and when should it update that memory to help in real time?
+I like turning research ideas into tools people can use. I’m especially curious about how AI can make sense of changing environments and fit naturally into everyday work.
 
-- 🔬 At SIAT, I study lightweight medical image segmentation and prediction refinement. At CUHK-Shenzhen, I contribute to research on multimodal behavioral assessment for autistic children.
-- 🎵 I love Khalil Fong’s music and enjoy singing. I’m a Steph Curry fan and play basketball and table tennis.
+🎵 I love Khalil Fong’s music and enjoy singing. I’m a Steph Curry fan and play basketball and table tennis.
 
 #### Projects
 
