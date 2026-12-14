@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 116" width="960" height="116">
+<style>
+text{fill:#18354c;font:600 25px "Helvetica Neue",Arial,sans-serif;letter-spacing:-.5px;text-anchor:middle}
+.bar{fill:#43778a}.accent{fill:#c36749}.muted{fill:#cad8dc}
+@media(prefers-color-scheme:dark){text{fill:#e9f0f4}.bar{fill:#83c8d7}.accent{fill:#f39e7d}.muted{fill:#374955}}
+@media(prefers-reduced-motion:no-preference){
+.beat{animation:beat 2.7s ease-in-out infinite alternate;transform-origin:0 58px}
+@keyframes beat{0%{transform:scaleY(.48)}35%{transform:scaleY(1)}65%{transform:scaleY(.58)}100%{transform:scaleY(.9)}}
+#labels{animation:roll 12s ease-in-out infinite}
+@keyframes roll{0%,27%{transform:translateY(0)}33%,60%{transform:translateY(-60px)}66%,94%{transform:translateY(-120px)}100%{transform:translateY(-180px)}}
+}
+</style>
+<defs><rect id="dot" x="-3" y="-3" width="6" height="6" rx="1.7"/><clipPath id="window"><rect x="300" y="34" width="360" height="48"/></clipPath></defs>
+<g transform="translate(25)"><g class="beat muted" style="animation-delay:-0.00s"><use href="#dot" y="58"/></g></g>
+<g transform="translate(35)"><g class="beat muted" style="animation-delay:-0.18s"><use href="#dot" y="58"/></g></g>
+<g transform="translate(45)"><g class="beat muted" style="animation-delay:-0.36s"><use href="#dot" y="58"/></g></g>
+<g transform="translate(55)"><g class="beat muted" style="animation-delay:-0.54s"><use href="#dot" y="58"/></g></g>
+<g transform="translate(65)"><g class="beat muted" style="animation-delay:-0.72s"><use href="#dot" y="58"/></g></g>
+<g transform="translate(75)"><g class="beat muted" style="animation-delay:-0.90s"><use href="#dot" y="58"/></g></g>
+<g transform="translate(85)"><g class="beat muted" style="animation-delay:-1.08s"><use href="#dot" y="58"/></g></g>
+<g transform="translate(95)"><g class="beat bar" style="animation-delay:-1.26s"><use href="#dot" y="48"/><use href="#dot" y="58"/><use href="#dot" y="68"/></g></g>
+<g transform="translate(105)"><g class="beat bar" style="animation-delay:-1.44s"><use href="#dot" y="28"/><use href="#dot" y="38"/><use href="#dot" y="48"/><use href="#dot" y="58"/><use href="#dot" y="68"/><use href="#dot" y="78"/><use href="#dot" y="88"/></g></g>
+<g transform="translate(115)"><g class="beat bar" style="animation-delay:-1.62s"><use href="#dot" y="18"/><use href="#dot" y="28"/><use href="#dot" y="38"/><use href="#dot" y="48"/><use href="#dot" y="58"/><use href="#dot" y="68"/><use href="#dot" y="78"/><use href="#dot" y="88"/><use href="#dot" y="98"/></g></g>
+<g transform="translate(125)"><g class="beat bar" style="animation-delay:-1.80s"><use href="#dot" y="28"/><use href="#dot" y="38"/><use href="#dot" y="48"/><use href="#dot" y="58"/><use href="#dot" y="68"/><use href="#dot" y="78"/><use href="#dot" y="88"/></g></g>
+<g transform="translate(135)"><g class="beat bar" style="animation-delay:-1.98s"><use href="#dot" y="38"/><use href="#dot" y="48"/><use href="#dot" y="58"/><use href="#dot" y="68"/><use href="#dot" y="78"/></g></g>
+<g transform="translate(145)"><g class="beat bar" style="animation-delay:-2.16s"><use href="#dot" y="48"/><use href="#dot" y="58"/><use href="#dot" y="68"/></g></g>
+<g transform="translate(155)"><g class="beat bar" style="animation-delay:-2.34s"><use href="#dot" y="48"/><use href="#dot" y="58"/><use href="#dot" y="68"/></g></g>
+<g transform="translate(165)"><g class="beat accent" style="animation-delay:-2.52s"><use href="#dot" y="38"/><use href="#dot" y="48"/><use href="#dot" y="58"/><use href="#dot" y="68"/><use href="#dot" y="78"/></g></g>
+<g transform="translate(175)"><g class="beat accent" style="animation-delay:-2.70s"><use href="#dot" y="28"/><use href="#dot" y="38"/><use href="#dot" y="48"/><use href="#dot" y="58"/><use href="#dot" y="68"/><use href="#dot" y="78"/><use href="#dot" y="88"/></g></g>
+<g transform="translate(185)"><g class="beat accent" style="animation-delay:-2.88s"><use href="#dot" y="18"/><use href="#dot" y="28"/><use href="#dot" y="38"/><use href="#dot" y="48"/><use href="#dot" y="58"/><use href="#dot" y="68"/><use href="#dot" y="78"/><use href="#dot" y="88"/><use href="#dot" y="98"/></g></g>
+<g transform="translate(195)"><g class="beat bar" style="animation-delay:-3.06s"><use href="#dot" y="18"/><use href="#dot" y="28"/><use href="#dot" y="38"/><use href="#dot" y="48"/><use href="#dot" y="58"/><use href="#dot" y="68"/><use href="#dot" y="78"/><use href="#dot" y="88"/><use href="#dot" y="98"/></g></g>
+<g transform="translate(205)"><g class="beat bar" style="animation-delay:-3.24s"><use href="#dot" y="38"/><use href="#dot" y="48"/><use href="#dot" y="58"/><use href="#dot" y="68"/><use href="#dot" y="78"/></g></g>
+<g transform="translate(215)"><g class="beat bar" style="animation-delay:-3.42s"><use href="#dot" y="48"/><use href="#dot" y="58"/><use href="#dot" y="68"/></g></g>
+<g transform="translate(225)"><g class="beat muted" style="animation-delay:-3.60s"><use href="#dot" y="58"/></g></g>
+<g transform="translate(235)"><g class="beat bar" style="animation-delay:-3.78s"><use href="#dot" y="48"/><use href="#dot" y="58"/><use href="#dot" y="68"/></g></g>
+<g transform="translate(245)"><g class="beat bar" style="animation-delay:-3.96s"><use href="#dot" y="48"/><use href="#dot" y="58"/><use href="#dot" y="68"/></g></g>
+<g transform="translate(255)"><g class="beat bar" style="animation-delay:-4.14s"><use href="#dot" y="48"/><use href="#dot" y="58"/><use href="#dot" y="68"/></g></g>
+<g transform="translate(265)"><g class="beat bar" style="animation-delay:-4.32s"><use href="#dot" y="48"/><use href="#dot" y="58"/><use href="#dot" y="68"/></g></g>
+<g transform="translate(275)"><g class="beat muted" style="animation-delay:-4.50s"><use href="#dot" y="58"/></g></g>
+<g transform="translate(285)"><g class="beat muted" style="animation-delay:-4.68s"><use href="#dot" y="58"/></g></g>
+<g transform="translate(295)"><g class="beat muted" style="animation-delay:-4.86s"><use href="#dot" y="58"/></g></g>
+<g transform="translate(935)"><g class="beat muted" style="animation-delay:-0.27s"><use href="#dot" y="58"/></g></g>
+<g transform="translate(925)"><g class="beat muted" style="animation-delay:-0.45s"><use href="#dot" y="58"/></g></g>
+<g transform="translate(915)"><g class="beat muted" style="animation-delay:-0.63s"><use href="#dot" y="58"/></g></g>
+<g transform="translate(905)"><g class="beat muted" style="animation-delay:-0.81s"><use href="#dot" y="58"/></g></g>
+<g transform="translate(895)"><g class="beat muted" style="animation-delay:-0.99s"><use href="#dot" y="58"/></g></g>
+<g transform="translate(885)"><g class="beat muted" style="animation-delay:-1.17s"><use href="#dot" y="58"/></g></g>
+<g transform="translate(875)"><g class="beat bar" style="animation-delay:-1.35s"><use href="#dot" y="48"/><use href="#dot" y="58"/><use href="#dot" y="68"/></g></g>
+<g transform="translate(865)"><g class="beat bar" style="animation-delay:-1.53s"><use href="#dot" y="38"/><use href="#dot" y="48"/><use href="#dot" y="58"/><use href="#dot" y="68"/><use href="#dot" y="78"/></g></g>
+<g transform="translate(855)"><g class="beat bar" style="animation-delay:-1.71s"><use href="#dot" y="28"/><use href="#dot" y="38"/><use href="#dot" y="48"/><use href="#dot" y="58"/><use href="#dot" y="68"/><use href="#dot" y="78"/><use href="#dot" y="88"/></g></g>
+<g transform="translate(845)"><g class="beat bar" style="animation-delay:-1.89s"><use href="#dot" y="28"/><use href="#dot" y="38"/><use href="#dot" y="48"/><use href="#dot" y="58"/><use href="#dot" y="68"/><use href="#dot" y="78"/><use href="#dot" y="88"/></g></g>
+<g transform="translate(835)"><g class="beat bar" style="animation-delay:-2.07s"><use href="#dot" y="38"/><use href="#dot" y="48"/><use href="#dot" y="58"/><use href="#dot" y="68"/><use href="#dot" y="78"/></g></g>
+<g transform="translate(825)"><g class="beat bar" style="animation-delay:-2.25s"><use href="#dot" y="48"/><use href="#dot" y="58"/><use href="#dot" y="68"/></g></g>
+<g transform="translate(815)"><g class="beat bar" style="animation-delay:-2.43s"><use href="#dot" y="48"/><use href="#dot" y="58"/><use href="#dot" y="68"/></g></g>
+<g transform="translate(805)"><g class="beat bar" style="animation-delay:-2.61s"><use href="#dot" y="38"/><use href="#dot" y="48"/><use href="#dot" y="58"/><use href="#dot" y="68"/><use href="#dot" y="78"/></g></g>
+<g transform="translate(795)"><g class="beat accent" style="animation-delay:-2.79s"><use href="#dot" y="18"/><use href="#dot" y="28"/><use href="#dot" y="38"/><use href="#dot" y="48"/><use href="#dot" y="58"/><use href="#dot" y="68"/><use href="#dot" y="78"/><use href="#dot" y="88"/><use href="#dot" y="98"/></g></g>
+<g transform="translate(785)"><g class="beat accent" style="animation-delay:-2.97s"><use href="#dot" y="8"/><use href="#dot" y="18"/><use href="#dot" y="28"/><use href="#dot" y="38"/><use href="#dot" y="48"/><use href="#dot" y="58"/><use href="#dot" y="68"/><use href="#dot" y="78"/><use href="#dot" y="88"/><use href="#dot" y="98"/><use href="#dot" y="108"/></g></g>
+<g transform="translate(775)"><g class="beat accent" style="animation-delay:-3.15s"><use href="#dot" y="18"/><use href="#dot" y="28"/><use href="#dot" y="38"/><use href="#dot" y="48"/><use href="#dot" y="58"/><use href="#dot" y="68"/><use href="#dot" y="78"/><use href="#dot" y="88"/><use href="#dot" y="98"/></g></g>
+<g transform="translate(765)"><g class="beat bar" style="animation-delay:-3.33s"><use href="#dot" y="38"/><use href="#dot" y="48"/><use href="#dot" y="58"/><use href="#dot" y="68"/><use href="#dot" y="78"/></g></g>
+<g transform="translate(755)"><g class="beat bar" style="animation-delay:-3.51s"><use href="#dot" y="48"/><use href="#dot" y="58"/><use href="#dot" y="68"/></g></g>
+<g transform="translate(745)"><g class="beat muted" style="animation-delay:-3.69s"><use href="#dot" y="58"/></g></g>
+<g transform="translate(735)"><g class="beat bar" style="animation-delay:-3.87s"><use href="#dot" y="48"/><use href="#dot" y="58"/><use href="#dot" y="68"/></g></g>
+<g transform="translate(725)"><g class="beat bar" style="animation-delay:-4.05s"><use href="#dot" y="48"/><use href="#dot" y="58"/><use href="#dot" y="68"/></g></g>
+<g transform="translate(715)"><g class="beat bar" style="animation-delay:-4.23s"><use href="#dot" y="48"/><use href="#dot" y="58"/><use href="#dot" y="68"/></g></g>
+<g transform="translate(705)"><g class="beat bar" style="animation-delay:-4.41s"><use href="#dot" y="48"/><use href="#dot" y="58"/><use href="#dot" y="68"/></g></g>
+<g transform="translate(695)"><g class="beat muted" style="animation-delay:-4.59s"><use href="#dot" y="58"/></g></g>
+<g transform="translate(685)"><g class="beat muted" style="animation-delay:-4.77s"><use href="#dot" y="58"/></g></g>
+<g transform="translate(675)"><g class="beat muted" style="animation-delay:-4.95s"><use href="#dot" y="58"/></g></g>
+<g transform="translate(665)"><g class="beat muted" style="animation-delay:-5.13s"><use href="#dot" y="58"/></g></g>
+<g clip-path="url(#window)"><g id="labels"><text x="480" y="67">Human–AI Interaction</text><text x="480" y="127">Multimodal Learning</text><text x="480" y="187">Efficient AI Systems</text><text x="480" y="247">Human–AI Interaction</text></g></g></svg>
