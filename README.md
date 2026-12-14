@@ -1,4 +1,4 @@
-[![Jiachi Zhang · Efficient AI and multimodal systems](assets/studio-cover.svg)](https://tyui99.github.io/)
+[![Jiachi Zhang · Efficient AI and multimodal systems](assets/jiachi-mesh.svg)](https://tyui99.github.io/)
 
 I’m **Jacky**, an Information Engineering student at **South China University of Technology**. I work on efficient vision models, speech recognition and wearable AI.
 
