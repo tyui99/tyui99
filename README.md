@@ -13,11 +13,11 @@
 <table>
 <tr>
 <td width="49%"><a href="https://github.com/tyui99/SceneSync"><img src="assets/scenesync.webp" width="400" alt="SceneSync"></a></td>
-<td><b><a href="https://github.com/tyui99/SceneSync">SceneSync</a></b><br>导演在眼镜实时画面里标出道具，场务通过语音追问并拍照回传。<br><a href="https://tyui99.github.io/SceneSync/">在线体验</a> · <a href="https://www.bilibili.com/video/BV12NCyzfEof/">43 秒实录</a></td>
+<td><b><a href="https://github.com/tyui99/SceneSync">SceneSync</a></b><br>片场换了机位，道具还得接上上一镜。智能眼镜让导演看到场务眼前的画面，AI 负责传话、记住任务进度，让场务腾出双手。<br><a href="https://tyui99.github.io/SceneSync/">在线体验</a> · <a href="https://www.bilibili.com/video/BV12NCyzfEof/">43 秒实录</a></td>
 </tr>
 <tr>
 <td width="49%"><a href="https://github.com/tyui99/Glimiboo"><img src="assets/glimiboo.svg" width="400" alt="Glimiboo"></a></td>
-<td><b><a href="https://github.com/tyui99/Glimiboo/blob/main/README.zh-CN.md">Glimiboo</a></b><br>与助手对话，把想法变成可编辑的画布，逐步修改或撤销。</td>
+<td><b><a href="https://github.com/tyui99/Glimiboo/blob/main/README.zh-CN.md">Glimiboo</a></b><br>如果 AI 的回答能动手试呢？Glimiboo 把对话里的想法变成交互实验。拖动一个参数，看结果怎么变，再接着问为什么。</td>
 </tr>
 </table>
 

@@ -13,11 +13,11 @@ I like turning research ideas into tools people can use. I’m especially curiou
 <table>
 <tr>
 <td width="49%"><a href="https://github.com/tyui99/SceneSync"><img src="assets/scenesync.webp" width="400" alt="SceneSync"></a></td>
-<td><b><a href="https://github.com/tyui99/SceneSync">SceneSync</a></b><br>Rokid glasses relay cues and send photos back to the director.<br><a href="https://tyui99.github.io/SceneSync/">Live demo</a> · <a href="https://www.bilibili.com/video/BV12NCyzfEof/">43s video</a></td>
+<td><b><a href="https://github.com/tyui99/SceneSync">SceneSync</a></b><br>When the camera moves, the props still need to match the last shot. Smart glasses share the crew’s view with the director while AI relays cues and tracks tasks hands-free.<br><a href="https://tyui99.github.io/SceneSync/">Live demo</a> · <a href="https://www.bilibili.com/video/BV12NCyzfEof/">43s video</a></td>
 </tr>
 <tr>
 <td width="49%"><a href="https://github.com/tyui99/Glimiboo"><img src="assets/glimiboo.svg" width="400" alt="Glimiboo"></a></td>
-<td><b><a href="https://github.com/tyui99/Glimiboo">Glimiboo</a></b><br>Turn a conversation into a canvas you can edit, reorder and undo.</td>
+<td><b><a href="https://github.com/tyui99/Glimiboo">Glimiboo</a></b><br>What if you could experiment with an AI answer? Glimiboo turns a conversation into an interactive model. Move a slider, see what changes, then ask why.</td>
 </tr>
 </table>
 
