@@ -38,7 +38,6 @@
 
 **Gain-Aware Controller** · ICONIP 2026 · [论文 ↗](https://arxiv.org/abs/2607.03062) · [代码 ↗](https://github.com/tyui99/Gain-Aware-Prediction-Space-Recursive-Controller)
 
-#### 关于我
+#### 联系方式
 
-欢迎来聊交互智能、开源项目，或者你在片场遇到的协作难题。<br>
  [联系我](mailto:jingzhizhang569@gmail.com) · [LinkedIn](https://www.linkedin.com/in/jiachi-zhang-8946b8388/)

@@ -38,7 +38,6 @@ I like turning research ideas into tools people can use. I’m especially curiou
 
 **Gain-Aware Controller** · ICONIP 2026 · [Paper ↗](https://arxiv.org/abs/2607.03062) · [Code ↗](https://github.com/tyui99/Gain-Aware-Prediction-Space-Recursive-Controller)
 
-#### About
+#### Contact
 
-I’d love to hear about the tools you build, especially the moments when you wish they’d get out of the way.<br>
 [Email](mailto:jingzhizhang569@gmail.com) · [LinkedIn](https://www.linkedin.com/in/jiachi-zhang-8946b8388/)
