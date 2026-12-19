@@ -21,7 +21,7 @@
 </tr>
 <tr>
 <td width="49%"><a href="https://github.com/tyui99/relayfield"><img src="assets/relayfield.svg" width="400" alt="Relayfield"></a></td>
-<td><b><a href="https://github.com/tyui99/relayfield">Relayfield</a></b><br>面向 macOS 与 Linux 的桌面任务工作台，支持语音、模型连接检测、任务记录与 Codex / ChatGPT 交接。<br><a href="https://github.com/tyui99/relayfield/blob/main/README.zh-CN.md">快速开始</a> · <a href="https://github.com/tyui99/relayfield/blob/main/docs/verification.md">实测记录</a></td>
+<td><b><a href="https://github.com/tyui99/relayfield">Relayfield</a></b><br>把语音、文字和截图变成可重复使用的个人工作流。常用指令存一次，下次换内容就能用。<br><a href="https://github.com/tyui99/relayfield/blob/main/README.zh-CN.md">快速开始</a> · <a href="https://github.com/tyui99/relayfield/blob/main/docs/verification.md">实测记录</a></td>
 </tr>
 </table>
 
@@ -30,7 +30,7 @@
 <table>
 <tr>
 <td width="49%"><a href="https://github.com/tyui99/hygon-k500-infra"><img src="assets/hygon.svg" width="400" alt="Hygon K500 Infra"></a></td>
-<td><b><a href="https://github.com/tyui99/hygon-k500-infra">Hygon K500 Infra</a></b><br>海光 K500 推理适配、性能分析和可复现优化，以 Qwen3-ASR 和 MiniCPM-o 为实测案例。<br><a href="https://github.com/tyui99/hygon-k500-infra/blob/main/docs/reproduction.md">复现</a> · <a href="https://github.com/tyui99/hygon-k500-infra/blob/main/results/README.md">实测数据</a></td>
+<td><b><a href="https://github.com/tyui99/hygon-k500-infra">Hygon K500 Infra</a></b><br>海光 K500SM_AI 训推实验。以语音识别为起点，研究并发精度、确定性算子、双卡通信和训练优化。<br><a href="https://github.com/tyui99/hygon-k500-infra/blob/main/docs/reproduction.md">复现</a> · <a href="https://github.com/tyui99/hygon-k500-infra/blob/main/results/README.md">实测数据</a></td>
 </tr>
 </table>
 

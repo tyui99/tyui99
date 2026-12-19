@@ -21,7 +21,7 @@ I like turning research ideas into tools people can use. I’m especially curiou
 </tr>
 <tr>
 <td width="49%"><a href="https://github.com/tyui99/relayfield"><img src="assets/relayfield.svg" width="400" alt="Relayfield"></a></td>
-<td><b><a href="https://github.com/tyui99/relayfield">Relayfield</a></b><br>A local-first desktop workspace for macOS and Linux with speech input, model-health checks, task history and Codex / ChatGPT handoffs.<br><a href="https://github.com/tyui99/relayfield#quick-start">Quick start</a> · <a href="https://github.com/tyui99/relayfield/blob/main/docs/verification.md">Verification</a></td>
+<td><b><a href="https://github.com/tyui99/relayfield">Relayfield</a></b><br>Turn voice, text and screenshots into reusable personal workflows on macOS and Linux.<br><a href="https://github.com/tyui99/relayfield#quick-start">Quick start</a> · <a href="https://github.com/tyui99/relayfield/blob/main/docs/verification.md">Verification</a></td>
 </tr>
 </table>
 
@@ -30,7 +30,7 @@ I like turning research ideas into tools people can use. I’m especially curiou
 <table>
 <tr>
 <td width="49%"><a href="https://github.com/tyui99/hygon-k500-infra"><img src="assets/hygon.svg" width="400" alt="Hygon K500 Infra"></a></td>
-<td><b><a href="https://github.com/tyui99/hygon-k500-infra">Hygon K500 Infra</a></b><br>Hygon K500 inference compatibility and reproducible performance work, with Qwen3-ASR and MiniCPM-o as hardware-tested cases.<br><a href="https://github.com/tyui99/hygon-k500-infra/blob/main/docs/reproduction.md">Setup</a> · <a href="https://github.com/tyui99/hygon-k500-infra/blob/main/results/README.md">Measurements</a></td>
+<td><b><a href="https://github.com/tyui99/hygon-k500-infra">Hygon K500 Infra</a></b><br>Training and inference on Hygon K500SM_AI, from speech recognition and deterministic kernels to dual-card communication.<br><a href="https://github.com/tyui99/hygon-k500-infra/blob/main/docs/reproduction.md">Setup</a> · <a href="https://github.com/tyui99/hygon-k500-infra/blob/main/results/README.md">Measurements</a></td>
 </tr>
 </table>
 
