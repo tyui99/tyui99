@@ -1,6 +1,5 @@
-<h2 align="center">Hi, I’m <a href="https://tyui99.github.io/">Jiachi Zhang</a> 👋</h2>
-<p align="center"><img src="assets/focus.svg" width="680" alt="Human–AI interaction · Multimodal learning · Efficient AI systems"></p>
-<p align="center"><a href="https://tyui99.github.io/">Homepage</a> · <a href="https://scholar.google.com/citations?user=4BDSTP8AAAAJ">Scholar</a> · <a href="https://tyui99.github.io/files/Jiachi_ZHANG_CV.pdf">CV</a> · <a href="mailto:jingzhizhang569@gmail.com">Email</a> · <a href="README.md">中文</a></p>
+<a href="https://tyui99.github.io/tyui99/"><img width="100%" src="assets/field.svg" alt="Jiachi Zhang · 张伽弛 · Interactive portfolio"></a>
+<p align="center"><a href="https://tyui99.github.io/tyui99/">Interactive portfolio</a> · <a href="https://tyui99.github.io/">Homepage</a> · <a href="https://scholar.google.com/citations?user=4BDSTP8AAAAJ">Scholar</a> · <a href="https://tyui99.github.io/files/Jiachi_ZHANG_CV.pdf">CV</a> · <a href="mailto:jingzhizhang569@gmail.com">Email</a> · <a href="README.md">中文</a></p>
 
 I study Information Engineering at **South China University of Technology**. My interests span **efficient AI, multimodal understanding, and human–AI interaction**.
 

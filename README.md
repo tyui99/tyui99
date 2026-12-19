@@ -1,6 +1,5 @@
-<h2 align="center">你好，我是 <a href="https://tyui99.github.io/">张伽弛</a> 👋</h2>
-<p align="center"><img src="assets/focus.svg" width="680" alt="Human–AI interaction · Multimodal learning · Efficient AI systems"></p>
-<p align="center"><a href="https://tyui99.github.io/">学术主页</a> · <a href="https://scholar.google.com/citations?user=4BDSTP8AAAAJ">Scholar</a> · <a href="https://tyui99.github.io/files/Jiachi_ZHANG_CV.pdf">简历</a> · <a href="mailto:jingzhizhang569@gmail.com">邮箱</a> · <a href="README.en.md">English</a></p>
+<a href="https://tyui99.github.io/tyui99/"><img width="100%" src="assets/field.svg" alt="Jiachi Zhang · 张伽弛 · Interactive portfolio"></a>
+<p align="center"><a href="https://tyui99.github.io/tyui99/">交互作品集</a> · <a href="https://tyui99.github.io/">学术主页</a> · <a href="https://scholar.google.com/citations?user=4BDSTP8AAAAJ">Scholar</a> · <a href="https://tyui99.github.io/files/Jiachi_ZHANG_CV.pdf">简历</a> · <a href="mailto:jingzhizhang569@gmail.com">邮箱</a> · <a href="README.en.md">English</a></p>
 
 我在**华南理工大学**读信息工程，关注**高效 AI、多模态理解与人机交互**。
 
