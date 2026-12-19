@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Jiachi Zhang · Selected work</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;color:#f0f3ff;background:#080c17;font:16px/1.6 system-ui,sans-serif}
+canvas{position:fixed;inset:0;z-index:-1;width:100%;height:100%;pointer-events:none}
+main{width:min(1100px,88%);margin:auto}
+nav,footer{display:flex;justify-content:space-between;padding:28px 0;gap:20px}
+a{color:inherit;text-decoration:none}
+a:hover,a:focus-visible{color:#8cf2da}
+header{min-height:78svh;display:flex;flex-direction:column;justify-content:center;align-items:start}
+h1{font-size:clamp(56px,10vw,144px);line-height:.98;letter-spacing:-.075em;margin:24px 0;font-weight:570}
+small,nav,footer{font:13px/1.6 ui-monospace,monospace;letter-spacing:.05em;color:#8cebd9}
+p{max-width:540px;color:#b9c7df;font-size:clamp(16px,2vw,21px)}
+section{padding:8vh 0 22vh}
+article a{display:grid;grid-template-columns:1fr 1fr auto;align-items:center;gap:20px;padding:38px 0;border-top:1px solid #9fb5e44d;transition:padding .3s,background .3s}
+article a:hover{padding-inline:15px;background:#24345042}
+h2{font-size:clamp(25px,4vw,52px);letter-spacing:-.05em;margin:0;font-weight:480}
+article span{color:#bac7dc}
+@media(max-width:650px){article a{grid-template-columns:1fr auto;gap:6px}article span{grid-column:1;grid-row:2}nav{font-size:11px}}
+@media(prefers-reduced-motion:reduce){article a{transition:none}}
+</style>
+<canvas aria-hidden="true"></canvas>
+<main>
+<nav><a href="https://github.com/tyui99">← GitHub / tyui99</a><a href="https://tyui99.github.io/">学术主页 ↗</a></nav>
+<header><small>RESEARCH &amp; OPEN SOURCE</small><h1>Jiachi Zhang</h1>
+<p>我研究多模态理解、人机交互与高效推理。<br>从智能眼镜到桌面助手，探索 AI 如何跟上人的动作。</p>
+<a href="#work">浏览项目 ↓</a></header>
+<section id="work">
+<article><a href="https://github.com/tyui99/relayfield"><h2>Relayfield</h2><span>用语音、截图和个人记忆串起桌面任务。</span>↗</a></article>
+<article><a href="https://github.com/tyui99/SceneSync"><h2>SceneSync</h2><span>共享智能眼镜的第一视角，协作完成现场任务。</span>↗</a></article>
+<article><a href="https://github.com/tyui99/Glimiboo"><h2>Glimiboo</h2><span>能边听边说、随时被打断的多模态助手。</span>↗</a></article>
+<article><a href="https://github.com/tyui99/hygon-k500-infra"><h2>Hygon K500</h2><span>海光 DCU 上的推理、训练与双卡通信实验。</span>↗</a></article>
+<article><a href="https://github.com/sgl-project/sglang-omni/pulls?q=author%3Atyui99"><h2>SGLang-Omni</h2><span>社区贡献 · 实时多模态服务与桌面适配</span>↗</a></article>
+<article><a href="https://github.com/cngpu/cngpu-data/pulls?q=author%3Atyui99"><h2>CNGPU</h2><span>社区贡献 · 国产算力实机验证与复现</span>↗</a></article>
+</section>
+<footer><a href="#">回到顶部 ↑</a><a href="https://github.com/tyui99?tab=repositories">全部仓库 ↗</a></footer>
+</main>
+<script>
+const canvas = document.querySelector('canvas');
+const ctx = canvas.getContext('2d');
+const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+let x=.72, y=.45, goalX=x, goalY=y, phase=0;
+function resize(){
+  const ratio=Math.min(devicePixelRatio,2);
+  canvas.width=innerWidth*ratio;
+  canvas.height=innerHeight*ratio;
+  ctx.setTransform(ratio,0,0,ratio,0,0);
+  draw();
+}
+function draw(){
+  const w=innerWidth,h=innerHeight;
+  const scroll=reduced.matches ? 0 : scrollY/h;
+  const center=w*x, level=h*y;
+  ctx.clearRect(0,0,w,h);
+  const glow=ctx.createRadialGradient(center,level,0,center,level,w*.65);
+  glow.addColorStop(0,'#213766');glow.addColorStop(1,'#080c17');
+  ctx.fillStyle=glow;ctx.fillRect(0,0,w,h);
+  for(let row=0;row<62;row++){
+    ctx.beginPath();
+    for(let i=0;i<=140;i++){
+      const u=i/140,t=row/62;
+      const bend=Math.exp(-10*(u-x)**2);
+      const wave=Math.sin(6*u+phase+t*2+scroll*2)*.18;
+      const v=.58+.42*t+wave+bend*(y-.65)*.9+.12*Math.sin(10*u-t*3+phase*.6);
+      ctx.lineTo(u*w,v*h);
+    }
+    ctx.strokeStyle='hsla('+(164+row*1.1+scroll*20)+',85%,72%,'+(.13+.16*Math.sin(row*.1)**2)+')';
+    ctx.stroke();
+  }
+}
+function frame(time){
+  if(reduced.matches || document.hidden) return;
+  x+=(goalX-x)*.045;y+=(goalY-y)*.045;phase=time*.00026;
+  draw();animation=requestAnimationFrame(frame);
+}
+addEventListener('pointermove',e=>{goalX=e.clientX/innerWidth;goalY=e.clientY/innerHeight});
+addEventListener('resize',resize);
+let animation;
+function restart(){
+  cancelAnimationFrame(animation);
+  resize();
+  if(!reduced.matches && !document.hidden) animation=requestAnimationFrame(frame);
+}
+document.addEventListener('visibilitychange',restart);
+reduced.addEventListener('change',restart);
+restart();
+</script>
+</html>
