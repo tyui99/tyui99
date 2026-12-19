@@ -29,7 +29,7 @@
 
 <table>
 <tr>
-<td width="49%"><a href="https://github.com/tyui99/hygon-k500-infra"><img src="assets/hygon.svg" width="400" alt="Omni ASR"></a></td>
+<td width="49%"><a href="https://github.com/tyui99/hygon-k500-infra"><img src="assets/hygon.svg" width="400" alt="Hygon K500 Infra"></a></td>
 <td><b><a href="https://github.com/tyui99/hygon-k500-infra">Hygon K500 Infra</a></b><br>海光 K500 推理适配、性能分析和可复现优化，以 Qwen3-ASR 和 MiniCPM-o 为实测案例。<br><a href="https://github.com/tyui99/hygon-k500-infra/blob/main/docs/reproduction.md">复现</a> · <a href="https://github.com/tyui99/hygon-k500-infra/blob/main/results/README.md">实测数据</a></td>
 </tr>
 </table>

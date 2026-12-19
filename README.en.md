@@ -29,7 +29,7 @@ I like turning research ideas into tools people can use. I’m especially curiou
 
 <table>
 <tr>
-<td width="49%"><a href="https://github.com/tyui99/hygon-k500-infra"><img src="assets/hygon.svg" width="400" alt="Omni ASR"></a></td>
+<td width="49%"><a href="https://github.com/tyui99/hygon-k500-infra"><img src="assets/hygon.svg" width="400" alt="Hygon K500 Infra"></a></td>
 <td><b><a href="https://github.com/tyui99/hygon-k500-infra">Hygon K500 Infra</a></b><br>Hygon K500 inference compatibility and reproducible performance work, with Qwen3-ASR and MiniCPM-o as hardware-tested cases.<br><a href="https://github.com/tyui99/hygon-k500-infra/blob/main/docs/reproduction.md">Setup</a> · <a href="https://github.com/tyui99/hygon-k500-infra/blob/main/results/README.md">Measurements</a></td>
 </tr>
 </table>
