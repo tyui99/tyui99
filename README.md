@@ -19,6 +19,10 @@
 <td width="49%"><a href="https://github.com/tyui99/Glimiboo"><img src="assets/glimiboo.svg" width="400" alt="Glimiboo"></a></td>
 <td><b><a href="https://github.com/tyui99/Glimiboo/blob/main/README.zh-CN.md">Glimiboo</a></b><br>实时全双工多模态 AI 助手，能结合共享画面理解问题，边说边听，随时回应你的插话。</td>
 </tr>
+<tr>
+<td width="49%"><a href="https://github.com/tyui99/adaptive-desktop"><img src="assets/adaptive-desktop.webp" width="400" alt="Adaptive Desktop"></a></td>
+<td><b><a href="https://github.com/tyui99/adaptive-desktop">Adaptive Desktop</a></b><br>面向 macOS 与 Linux 的本地优先桌面助手，探索实时多模态交互、任务进展感知与 Codex / ChatGPT 协作。<br><a href="https://github.com/tyui99/adaptive-desktop/blob/main/README.zh-CN.md">快速开始</a> · <a href="https://github.com/tyui99/adaptive-desktop/blob/main/docs/verification.md">实测记录</a></td>
+</tr>
 </table>
 
 #### 推理系统

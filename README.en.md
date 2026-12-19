@@ -19,6 +19,10 @@ I like turning research ideas into tools people can use. I’m especially curiou
 <td width="49%"><a href="https://github.com/tyui99/Glimiboo"><img src="assets/glimiboo.svg" width="400" alt="Glimiboo"></a></td>
 <td><b><a href="https://github.com/tyui99/Glimiboo">Glimiboo</a></b><br>A real-time, full-duplex multimodal AI assistant that listens while speaking, follows your shared view and responds to interruptions.</td>
 </tr>
+<tr>
+<td width="49%"><a href="https://github.com/tyui99/adaptive-desktop"><img src="assets/adaptive-desktop.webp" width="400" alt="Adaptive Desktop"></a></td>
+<td><b><a href="https://github.com/tyui99/adaptive-desktop">Adaptive Desktop</a></b><br>A local-first desktop assistant for macOS and Linux, exploring real-time multimodal interaction, progress-aware computation and Codex / ChatGPT collaboration.<br><a href="https://github.com/tyui99/adaptive-desktop#quick-start">Quick start</a> · <a href="https://github.com/tyui99/adaptive-desktop/blob/main/docs/verification.md">Verification</a></td>
+</tr>
 </table>
 
 #### Inference systems
