@@ -20,8 +20,8 @@
 <td><b><a href="https://github.com/tyui99/Glimiboo/blob/main/README.zh-CN.md">Glimiboo</a></b><br>实时全双工多模态 AI 助手，能结合共享画面理解问题，边说边听，随时回应你的插话。</td>
 </tr>
 <tr>
-<td width="49%"><a href="https://github.com/tyui99/adaptive-desktop"><img src="assets/adaptive-desktop.webp" width="400" alt="Adaptive Desktop"></a></td>
-<td><b><a href="https://github.com/tyui99/adaptive-desktop">Adaptive Desktop</a></b><br>面向 macOS 与 Linux 的本地优先桌面助手，探索实时多模态交互、任务进展感知与 Codex / ChatGPT 协作。<br><a href="https://github.com/tyui99/adaptive-desktop/blob/main/README.zh-CN.md">快速开始</a> · <a href="https://github.com/tyui99/adaptive-desktop/blob/main/docs/verification.md">实测记录</a></td>
+<td width="49%"><a href="https://github.com/tyui99/relayfield"><img src="assets/relayfield.svg" width="400" alt="Relayfield"></a></td>
+<td><b><a href="https://github.com/tyui99/relayfield">Relayfield</a></b><br>面向 macOS 与 Linux 的桌面任务工作台，支持语音、模型连接检测、任务记录与 Codex / ChatGPT 交接。<br><a href="https://github.com/tyui99/relayfield/blob/main/README.zh-CN.md">快速开始</a> · <a href="https://github.com/tyui99/relayfield/blob/main/docs/verification.md">实测记录</a></td>
 </tr>
 </table>
 
@@ -29,8 +29,21 @@
 
 <table>
 <tr>
-<td width="49%"><a href="https://github.com/tyui99/k100-omni-asr"><img src="assets/hygon.svg" width="400" alt="Omni ASR"></a></td>
-<td><b><a href="https://github.com/tyui99/k100-omni-asr">Omni ASR</a></b><br>用实测记录和开源补丁，帮开发者把语音识别模型跑在海光 DCU 上。<br><a href="https://github.com/tyui99/k100-omni-asr/blob/main/docs/reproduction.md">复现</a> · <a href="https://github.com/tyui99/k100-omni-asr/blob/main/results/README.md">实测数据</a></td>
+<td width="49%"><a href="https://github.com/tyui99/hygon-k500-infra"><img src="assets/hygon.svg" width="400" alt="Omni ASR"></a></td>
+<td><b><a href="https://github.com/tyui99/hygon-k500-infra">Hygon K500 Infra</a></b><br>海光 K500 推理适配、性能分析和可复现优化，以 Qwen3-ASR 和 MiniCPM-o 为实测案例。<br><a href="https://github.com/tyui99/hygon-k500-infra/blob/main/docs/reproduction.md">复现</a> · <a href="https://github.com/tyui99/hygon-k500-infra/blob/main/results/README.md">实测数据</a></td>
+</tr>
+</table>
+
+#### 社区贡献
+
+<table>
+<tr>
+<td width="49%"><a href="https://github.com/tyui99/sglang-omni"><img src="assets/sglang-omni.svg" width="400" alt="SGLang-Omni"></a></td>
+<td><b><a href="https://github.com/sgl-project/sglang-omni">SGLang-Omni</a></b><br>参与实时多模态推理与 SGLive 桌面适配，关注 macOS、Linux 和国产卡。<br><a href="https://github.com/tyui99/sglang-omni">开发 fork</a> · <a href="https://github.com/sgl-project/sglang-omni/pulls?q=is%3Apr+author%3Atyui99">贡献 PR</a></td>
+</tr>
+<tr>
+<td width="49%"><a href="https://github.com/tyui99/cngpu-data"><img src="assets/cngpu.svg" width="400" alt="CNGPU"></a></td>
+<td><b><a href="https://github.com/cngpu">CNGPU</a></b><br>参与国产 GPU 开源基础设施社区，整理海光设备的实机验证与复现入口。<br><a href="https://github.com/tyui99/cngpu-data">数据 fork</a> · <a href="https://github.com/tyui99/cngpu-kit">工具 fork</a> · <a href="https://github.com/cngpu/cngpu-data/pulls?q=is%3Apr+author%3Atyui99">贡献 PR</a></td>
 </tr>
 </table>
 

@@ -20,8 +20,8 @@ I like turning research ideas into tools people can use. I’m especially curiou
 <td><b><a href="https://github.com/tyui99/Glimiboo">Glimiboo</a></b><br>A real-time, full-duplex multimodal AI assistant that listens while speaking, follows your shared view and responds to interruptions.</td>
 </tr>
 <tr>
-<td width="49%"><a href="https://github.com/tyui99/adaptive-desktop"><img src="assets/adaptive-desktop.webp" width="400" alt="Adaptive Desktop"></a></td>
-<td><b><a href="https://github.com/tyui99/adaptive-desktop">Adaptive Desktop</a></b><br>A local-first desktop assistant for macOS and Linux, exploring real-time multimodal interaction, progress-aware computation and Codex / ChatGPT collaboration.<br><a href="https://github.com/tyui99/adaptive-desktop#quick-start">Quick start</a> · <a href="https://github.com/tyui99/adaptive-desktop/blob/main/docs/verification.md">Verification</a></td>
+<td width="49%"><a href="https://github.com/tyui99/relayfield"><img src="assets/relayfield.svg" width="400" alt="Relayfield"></a></td>
+<td><b><a href="https://github.com/tyui99/relayfield">Relayfield</a></b><br>A local-first desktop workspace for macOS and Linux with speech input, model-health checks, task history and Codex / ChatGPT handoffs.<br><a href="https://github.com/tyui99/relayfield#quick-start">Quick start</a> · <a href="https://github.com/tyui99/relayfield/blob/main/docs/verification.md">Verification</a></td>
 </tr>
 </table>
 
@@ -29,8 +29,21 @@ I like turning research ideas into tools people can use. I’m especially curiou
 
 <table>
 <tr>
-<td width="49%"><a href="https://github.com/tyui99/k100-omni-asr"><img src="assets/hygon.svg" width="400" alt="Omni ASR"></a></td>
-<td><b><a href="https://github.com/tyui99/k100-omni-asr">Omni ASR</a></b><br>Reusable patches and hardware measurements for running speech AI on Hygon accelerators.<br><a href="https://github.com/tyui99/k100-omni-asr/blob/main/docs/reproduction.md">Setup</a> · <a href="https://github.com/tyui99/k100-omni-asr/blob/main/results/README.md">Measurements</a></td>
+<td width="49%"><a href="https://github.com/tyui99/hygon-k500-infra"><img src="assets/hygon.svg" width="400" alt="Omni ASR"></a></td>
+<td><b><a href="https://github.com/tyui99/hygon-k500-infra">Hygon K500 Infra</a></b><br>Hygon K500 inference compatibility and reproducible performance work, with Qwen3-ASR and MiniCPM-o as hardware-tested cases.<br><a href="https://github.com/tyui99/hygon-k500-infra/blob/main/docs/reproduction.md">Setup</a> · <a href="https://github.com/tyui99/hygon-k500-infra/blob/main/results/README.md">Measurements</a></td>
+</tr>
+</table>
+
+#### Open-source contributions
+
+<table>
+<tr>
+<td width="49%"><a href="https://github.com/tyui99/sglang-omni"><img src="assets/sglang-omni.svg" width="400" alt="SGLang-Omni"></a></td>
+<td><b><a href="https://github.com/sgl-project/sglang-omni">SGLang-Omni</a></b><br>Real-time multimodal serving and SGLive desktop integration, focusing on macOS, Linux and domestic accelerators.<br><a href="https://github.com/tyui99/sglang-omni">Development fork</a> · <a href="https://github.com/sgl-project/sglang-omni/pulls?q=is%3Apr+author%3Atyui99">Contribution PRs</a></td>
+</tr>
+<tr>
+<td width="49%"><a href="https://github.com/tyui99/cngpu-data"><img src="assets/cngpu.svg" width="400" alt="CNGPU"></a></td>
+<td><b><a href="https://github.com/cngpu">CNGPU</a></b><br>Community work on domestic GPU infrastructure, documenting hardware validation and reproduction paths for Hygon DCUs.<br><a href="https://github.com/tyui99/cngpu-data">Data fork</a> · <a href="https://github.com/tyui99/cngpu-kit">Tooling fork</a> · <a href="https://github.com/cngpu/cngpu-data/pulls?q=is%3Apr+author%3Atyui99">Contribution PRs</a></td>
 </tr>
 </table>
 
