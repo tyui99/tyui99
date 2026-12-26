@@ -41,7 +41,7 @@ def render(match):
     return f'<!-- stars:{repo} -->{link}<!-- /stars -->'
 
 
-for page in (Path('README.md'), Path('README.en.md')):
+for page in (Path('README.md'), Path('README.zh-CN.md')):
     page.write_text(slot.sub(render, page.read_text()))
 
 for icon in icons.glob('*.svg'):

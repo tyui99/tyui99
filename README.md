@@ -1,59 +1,59 @@
 <a href="https://tyui99.github.io/tyui99/"><img width="100%" src="assets/field.svg" alt="Jiachi Zhang · 张伽弛 · Interactive portfolio"></a>
-<p align="center"><a href="https://tyui99.github.io/tyui99/">交互作品集</a> · <a href="https://tyui99.github.io/">学术主页</a> · <a href="https://scholar.google.com/citations?user=4BDSTP8AAAAJ">Scholar</a> · <a href="https://tyui99.github.io/files/Jiachi_ZHANG_CV.pdf">简历</a> · <a href="mailto:jingzhizhang569@gmail.com">邮箱</a> · <a href="README.en.md">English</a></p>
+<p align="center"><a href="https://tyui99.github.io/tyui99/">Interactive portfolio</a> · <a href="https://tyui99.github.io/">Homepage</a> · <a href="https://scholar.google.com/citations?user=4BDSTP8AAAAJ">Scholar</a> · <a href="https://tyui99.github.io/files/Jiachi_ZHANG_CV.pdf">CV</a> · <a href="mailto:jingzhizhang569@gmail.com">Email</a> · <a href="README.zh-CN.md">中文</a></p>
 
-我在**华南理工大学**读信息工程，关注**高效 AI、多模态理解与人机交互**。
+I study Information Engineering at **South China University of Technology**. My interests span **efficient AI, multimodal understanding, and human–AI interaction**.
 
-我喜欢把研究中的想法做成能用的工具，尤其好奇 AI 如何理解不断变化的环境，自然地参与人的日常工作。
+I like turning research ideas into tools people can use. I’m especially curious about how AI can make sense of changing environments and fit naturally into everyday work.
 
-🎵 喜欢方大同，也爱唱歌。是库里的球迷，平时打篮球和乒乓球。
+🎵 I love Khalil Fong’s music and enjoy singing. I’m a Steph Curry fan and play basketball and table tennis.
 
-#### 社区贡献
+#### Open-source contributions
 
 <table>
 <tr>
 <td width="49%"><a href="https://github.com/sgl-project/sglang-omni"><img src="assets/sglang-omni.svg" width="400" alt="SGLang-Omni"></a></td>
-<td><b><a href="https://github.com/sgl-project/sglang-omni">SGLang-Omni</a></b><!-- stars:sgl-project/sglang-omni --> &nbsp;<a href="https://github.com/sgl-project/sglang-omni/stargazers"><img src="assets/stars/2.5k.svg" alt="2.5k stars" height="16"></a><!-- /stars --><br>参与实时多模态推理与 SGLive 桌面适配，关注 macOS、Linux 和国产卡。<br><a href="https://github.com/tyui99/sglang-omni">开发仓库 ↗</a></td>
+<td><b><a href="https://github.com/sgl-project/sglang-omni">SGLang-Omni</a></b><!-- stars:sgl-project/sglang-omni --> &nbsp;<a href="https://github.com/sgl-project/sglang-omni/stargazers"><img src="assets/stars/2.5k.svg" alt="2.5k stars" height="16"></a><!-- /stars --><br>Real-time multimodal serving and SGLive desktop integration, focusing on macOS, Linux and domestic accelerators.<br><a href="https://github.com/tyui99/sglang-omni">Development fork ↗</a></td>
 </tr>
 <tr>
 <td width="49%"><a href="https://github.com/cngpu/cngpu-data"><img src="assets/cngpu.svg" width="400" alt="CNGPU"></a></td>
-<td><b><a href="https://github.com/cngpu">CNGPU</a></b><!-- stars:cngpu/cngpu.github.io --> &nbsp;<a href="https://github.com/cngpu/cngpu.github.io/stargazers"><img src="assets/stars/16.svg" alt="16 stars" height="16"></a><!-- /stars --><br>参与国产 GPU 开源基础设施社区，整理海光设备的实机验证与复现入口。<br><a href="https://github.com/cngpu/cngpu-data/blob/main/cards/dcu-k500sm-ai/capabilities.json">海光实测</a> · <a href="https://github.com/cngpu/cngpu-kit/pull/1">设备识别修复</a></td>
+<td><b><a href="https://github.com/cngpu">CNGPU</a></b><!-- stars:cngpu/cngpu.github.io --> &nbsp;<a href="https://github.com/cngpu/cngpu.github.io/stargazers"><img src="assets/stars/16.svg" alt="16 stars" height="16"></a><!-- /stars --><br>Community work on domestic GPU infrastructure, documenting hardware validation and reproduction paths for Hygon DCUs.<br><a href="https://github.com/cngpu/cngpu-data/blob/main/cards/dcu-k500sm-ai/capabilities.json">Hardware results</a> · <a href="https://github.com/cngpu/cngpu-kit/pull/1">Device detection fix</a></td>
 </tr>
 </table>
 
-#### 交互应用
+#### Interactive applications
 
 <table>
 <tr>
 <td width="49%"><a href="https://github.com/tyui99/SceneSync"><img src="assets/scenesync.webp" width="400" alt="SceneSync"></a></td>
-<td><b><a href="https://github.com/tyui99/SceneSync">SceneSync</a></b><br>通过智能眼镜共享第一视角，让 AI 帮现场与远端团队实时协作、交接任务。<br><a href="https://tyui99.github.io/SceneSync/">在线体验</a> · <a href="https://www.bilibili.com/video/BV12NCyzfEof/">43 秒实录</a><!-- stars:tyui99/SceneSync --><!-- /stars --></td>
+<td><b><a href="https://github.com/tyui99/SceneSync">SceneSync</a></b><br>Smart glasses share a live first-person view while AI helps field and remote teams coordinate work and hand off tasks.<br><a href="https://tyui99.github.io/SceneSync/">Live demo</a> · <a href="https://www.bilibili.com/video/BV12NCyzfEof/">43s video</a><!-- stars:tyui99/SceneSync --><!-- /stars --></td>
 </tr>
 <tr>
 <td width="49%"><a href="https://github.com/tyui99/Glimiboo"><img src="assets/glimiboo.svg" width="400" alt="Glimiboo"></a></td>
-<td><b><a href="https://github.com/tyui99/Glimiboo/blob/main/README.zh-CN.md">Glimiboo</a></b><br>实时全双工多模态 AI 助手，能结合共享画面理解问题，边说边听，随时回应你的插话。<br><a href="https://github.com/tyui99/Glimiboo">源代码</a><!-- stars:tyui99/Glimiboo --><!-- /stars --></td>
+<td><b><a href="https://github.com/tyui99/Glimiboo">Glimiboo</a></b><br>A real-time, full-duplex multimodal AI assistant that listens while speaking, follows your shared view and responds to interruptions.<br><a href="https://github.com/tyui99/Glimiboo">Source code</a><!-- stars:tyui99/Glimiboo --><!-- /stars --></td>
 </tr>
 <tr>
 <td width="49%"><a href="https://github.com/tyui99/relayfield"><img src="assets/relayfield.svg" width="400" alt="Relayfield"></a></td>
-<td><b><a href="https://github.com/tyui99/relayfield">Relayfield</a></b><br>把语音、文字和截图变成可重复使用的个人工作流。常用指令存一次，下次换内容就能用。<br><a href="https://github.com/tyui99/relayfield/blob/main/README.zh-CN.md">快速开始</a> · <a href="https://github.com/tyui99/relayfield/blob/main/docs/verification.md">实测记录</a><!-- stars:tyui99/relayfield --><!-- /stars --></td>
+<td><b><a href="https://github.com/tyui99/relayfield">Relayfield</a></b><br>Turn voice, text and screenshots into reusable personal workflows on macOS and Linux.<br><a href="https://github.com/tyui99/relayfield#quick-start">Quick start</a> · <a href="https://github.com/tyui99/relayfield/blob/main/docs/verification.md">Verification</a><!-- stars:tyui99/relayfield --><!-- /stars --></td>
 </tr>
 </table>
 
-#### 推理系统
+#### Inference systems
 
 <table>
 <tr>
 <td width="49%"><a href="https://github.com/tyui99/hygon-k500-infra"><img src="assets/hygon.svg" width="400" alt="Hygon K500 Infra"></a></td>
-<td><b><a href="https://github.com/tyui99/hygon-k500-infra">Hygon K500 Infra</a></b><br>海光 K500SM_AI 训推实验。以语音识别为起点，研究并发精度、确定性算子、双卡通信和训练优化。<br><a href="https://github.com/tyui99/hygon-k500-infra/blob/main/docs/reproduction.md">复现</a> · <a href="https://github.com/tyui99/hygon-k500-infra/blob/main/results/README.md">实测数据</a><!-- stars:tyui99/hygon-k500-infra --><!-- /stars --></td>
+<td><b><a href="https://github.com/tyui99/hygon-k500-infra">Hygon K500 Infra</a></b><br>Training and inference on Hygon K500SM_AI, from speech recognition and deterministic kernels to dual-card communication.<br><a href="https://github.com/tyui99/hygon-k500-infra/blob/main/docs/reproduction.md">Setup</a> · <a href="https://github.com/tyui99/hygon-k500-infra/blob/main/results/README.md">Measurements</a><!-- stars:tyui99/hygon-k500-infra --><!-- /stars --></td>
 </tr>
 </table>
 
-#### 研究论文
+#### Research
 
-<p align="center"><a href="https://tyui99.github.io/#research"><img width="510" src="assets/research.svg" alt="研究论文 · 前往学术主页"></a></p>
+<p align="center"><a href="https://tyui99.github.io/#research"><img width="510" src="assets/research.svg" alt="Research · Selected publications"></a></p>
 
-**RIGS-Refiner** · APSIPA ASC 2026 · **口头报告** · [论文 ↗](https://arxiv.org/abs/2607.03058) · [代码 ↗](https://github.com/tyui99/RIGS-Refiner)<!-- stars:tyui99/RIGS-Refiner --><!-- /stars -->
+**RIGS-Refiner** · APSIPA ASC 2026 · **Oral** · [Paper ↗](https://arxiv.org/abs/2607.03058) · [Code ↗](https://github.com/tyui99/RIGS-Refiner)<!-- stars:tyui99/RIGS-Refiner --><!-- /stars -->
 
-**Gain-Aware Controller** · ICONIP 2026 · [论文 ↗](https://arxiv.org/abs/2607.03062) · [代码 ↗](https://github.com/tyui99/Gain-Aware-Prediction-Space-Recursive-Controller)<!-- stars:tyui99/Gain-Aware-Prediction-Space-Recursive-Controller --><!-- /stars -->
+**Gain-Aware Controller** · ICONIP 2026 · [Paper ↗](https://arxiv.org/abs/2607.03062) · [Code ↗](https://github.com/tyui99/Gain-Aware-Prediction-Space-Recursive-Controller)<!-- stars:tyui99/Gain-Aware-Prediction-Space-Recursive-Controller --><!-- /stars -->
 
-#### 联系方式
+#### Contact
 
- [联系我](mailto:jingzhizhang569@gmail.com) · [LinkedIn](https://www.linkedin.com/in/jiachi-zhang-8946b8388/)
+[Email](mailto:jingzhizhang569@gmail.com) · [LinkedIn](https://www.linkedin.com/in/jiachi-zhang-8946b8388/)
