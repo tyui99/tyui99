@@ -38,11 +38,11 @@
 <table>
 <tr>
 <td width="49%"><a href="https://github.com/tyui99/sglang-omni"><img src="assets/sglang-omni.svg" width="400" alt="SGLang-Omni"></a></td>
-<td><b><a href="https://github.com/sgl-project/sglang-omni">SGLang-Omni</a></b><br>参与实时多模态推理与 SGLive 桌面适配，关注 macOS、Linux 和国产卡。<br><a href="https://github.com/tyui99/sglang-omni">开发 fork</a> · <a href="https://github.com/sgl-project/sglang-omni/pulls?q=is%3Apr+author%3Atyui99">贡献 PR</a></td>
+<td><b><a href="https://github.com/sgl-project/sglang-omni">SGLang-Omni</a></b> <a href="https://github.com/sgl-project/sglang-omni/stargazers"><img align="center" alt="SGLang-Omni upstream stars" src="https://img.shields.io/github/stars/sgl-project/sglang-omni?style=flat&amp;label=Stars&amp;color=24647b"></a><br>改进 SGLive 浏览器操作，修复麦克风释放和 macOS 截屏超时问题。<br><a href="https://github.com/search?type=pullrequests&amp;q=is%3Apr+is%3Amerged+author%3Atyui99+repo%3Asgl-project%2Fsglang-omni"><b>已合入 10 个 PR</b></a> · <a href="https://github.com/tyui99/sglang-omni">开发 fork</a></td>
 </tr>
 <tr>
 <td width="49%"><a href="https://github.com/tyui99/cngpu-data"><img src="assets/cngpu.svg" width="400" alt="CNGPU"></a></td>
-<td><b><a href="https://github.com/cngpu">CNGPU</a></b><br>参与国产 GPU 开源基础设施社区，整理海光设备的实机验证与复现入口。<br><a href="https://github.com/tyui99/cngpu-data">数据 fork</a> · <a href="https://github.com/tyui99/cngpu-kit">工具 fork</a> · <a href="https://github.com/cngpu/cngpu-data/pulls?q=is%3Apr+author%3Atyui99">贡献 PR</a></td>
+<td><b><a href="https://github.com/cngpu">CNGPU</a></b><br>修复海光 K500 设备识别，贡献语音识别部署与双卡训练实测记录。<br><a href="https://github.com/search?type=pullrequests&amp;q=is%3Apr+is%3Amerged+author%3Atyui99+org%3Acngpu"><b>已合入 8 个 PR</b></a> · <a href="https://github.com/tyui99/cngpu-data">数据 fork</a> · <a href="https://github.com/tyui99/cngpu-kit">工具 fork</a></td>
 </tr>
 </table>
 

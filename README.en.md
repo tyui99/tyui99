@@ -38,11 +38,11 @@ I like turning research ideas into tools people can use. I’m especially curiou
 <table>
 <tr>
 <td width="49%"><a href="https://github.com/tyui99/sglang-omni"><img src="assets/sglang-omni.svg" width="400" alt="SGLang-Omni"></a></td>
-<td><b><a href="https://github.com/sgl-project/sglang-omni">SGLang-Omni</a></b><br>Real-time multimodal serving and SGLive desktop integration, focusing on macOS, Linux and domestic accelerators.<br><a href="https://github.com/tyui99/sglang-omni">Development fork</a> · <a href="https://github.com/sgl-project/sglang-omni/pulls?q=is%3Apr+author%3Atyui99">Contribution PRs</a></td>
+<td><b><a href="https://github.com/sgl-project/sglang-omni">SGLang-Omni</a></b> <a href="https://github.com/sgl-project/sglang-omni/stargazers"><img align="center" alt="SGLang-Omni upstream stars" src="https://img.shields.io/github/stars/sgl-project/sglang-omni?style=flat&amp;label=Stars&amp;color=24647b"></a><br>Improved SGLive browser actions, microphone cleanup and macOS screenshot timeouts.<br><a href="https://github.com/search?type=pullrequests&amp;q=is%3Apr+is%3Amerged+author%3Atyui99+repo%3Asgl-project%2Fsglang-omni"><b>10 merged PRs</b></a> · <a href="https://github.com/tyui99/sglang-omni">Development fork</a></td>
 </tr>
 <tr>
 <td width="49%"><a href="https://github.com/tyui99/cngpu-data"><img src="assets/cngpu.svg" width="400" alt="CNGPU"></a></td>
-<td><b><a href="https://github.com/cngpu">CNGPU</a></b><br>Community work on domestic GPU infrastructure, documenting hardware validation and reproduction paths for Hygon DCUs.<br><a href="https://github.com/tyui99/cngpu-data">Data fork</a> · <a href="https://github.com/tyui99/cngpu-kit">Tooling fork</a> · <a href="https://github.com/cngpu/cngpu-data/pulls?q=is%3Apr+author%3Atyui99">Contribution PRs</a></td>
+<td><b><a href="https://github.com/cngpu">CNGPU</a></b><br>Fixed Hygon K500 detection and documented ASR deployment and dual-card training.<br><a href="https://github.com/search?type=pullrequests&amp;q=is%3Apr+is%3Amerged+author%3Atyui99+org%3Acngpu"><b>8 merged PRs</b></a> · <a href="https://github.com/tyui99/cngpu-data">Data fork</a> · <a href="https://github.com/tyui99/cngpu-kit">Tooling fork</a></td>
 </tr>
 </table>
 
