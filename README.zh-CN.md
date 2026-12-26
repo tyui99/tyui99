@@ -12,11 +12,11 @@
 <table>
 <tr>
 <td width="49%"><a href="https://github.com/sgl-project/sglang-omni"><img src="assets/sglang-omni.svg" width="400" alt="SGLang-Omni"></a></td>
-<td><b><a href="https://github.com/sgl-project/sglang-omni">SGLang-Omni</a></b><!-- stars:sgl-project/sglang-omni --> &nbsp;<a href="https://github.com/sgl-project/sglang-omni/stargazers"><img src="assets/stars/2.5k.svg" alt="2.5k stars" height="16"></a><!-- /stars --><br>参与实时多模态推理与 SGLive 桌面适配，关注 macOS、Linux 和国产卡。<br><a href="https://github.com/tyui99/sglang-omni">开发仓库 ↗</a></td>
+<td><b><a href="https://github.com/sgl-project/sglang-omni">SGLang-Omni</a></b><!-- stars:sgl-project/sglang-omni --> &nbsp;<a href="https://github.com/sgl-project/sglang-omni/stargazers"><img src="assets/stars/2.5k.svg" alt="2.5k stars" height="16"></a><!-- /stars --><br>面向多模态与语音模型的高性能推理框架，支持语音识别、语音合成和实时全双工对话。<br><a href="https://github.com/tyui99/sglang-omni">开发仓库 ↗</a></td>
 </tr>
 <tr>
 <td width="49%"><a href="https://github.com/cngpu/cngpu-data"><img src="assets/cngpu.svg" width="400" alt="CNGPU"></a></td>
-<td><b><a href="https://github.com/cngpu">CNGPU</a></b><!-- stars:cngpu/cngpu.github.io --> &nbsp;<a href="https://github.com/cngpu/cngpu.github.io/stargazers"><img src="assets/stars/16.svg" alt="16 stars" height="16"></a><!-- /stars --><br>参与国产 GPU 开源基础设施社区，整理海光设备的实机验证与复现入口。<br><a href="https://github.com/cngpu/cngpu-data/blob/main/cards/dcu-k500sm-ai/capabilities.json">海光实测</a> · <a href="https://github.com/cngpu/cngpu-kit/pull/1">设备识别修复</a></td>
+<td><b><a href="https://github.com/cngpu">CNGPU</a></b><!-- stars:cngpu/cngpu.github.io --> &nbsp;<a href="https://github.com/cngpu/cngpu.github.io/stargazers"><img src="assets/stars/16.svg" alt="16 stars" height="16"></a><!-- /stars --><br>面向国产 AI 加速卡的开源社区，通过算子优化、框架适配和真机评测，帮助开发者在不同硬件上部署模型。<br><a href="https://github.com/cngpu/cngpu-data/blob/main/cards/dcu-k500sm-ai/capabilities.json">海光实测</a> · <a href="https://github.com/cngpu/cngpu-kit/pull/1">设备识别修复</a></td>
 </tr>
 </table>
 
