@@ -7,6 +7,19 @@ I like turning research ideas into tools people can use. I’m especially curiou
 
 🎵 I love Khalil Fong’s music and enjoy singing. I’m a Steph Curry fan and play basketball and table tennis.
 
+#### Open-source contributions
+
+<table>
+<tr>
+<td width="49%"><a href="https://github.com/sgl-project/sglang-omni"><img src="assets/sglang-omni.svg" width="400" alt="SGLang-Omni"></a></td>
+<td><b><a href="https://github.com/sgl-project/sglang-omni">SGLang-Omni</a></b> <a href="https://github.com/sgl-project/sglang-omni/stargazers"><img align="center" alt="SGLang-Omni upstream stars" src="https://img.shields.io/github/stars/sgl-project/sglang-omni?style=flat&amp;label=Stars&amp;color=24647b"></a><br>Improved SGLive browser actions, microphone cleanup and macOS screenshot timeouts.<br><a href="https://github.com/tyui99/sglang-omni">Development fork</a></td>
+</tr>
+<tr>
+<td width="49%"><a href="https://github.com/cngpu/cngpu-data"><img src="assets/cngpu.svg" width="400" alt="CNGPU"></a></td>
+<td><b><a href="https://github.com/cngpu">CNGPU</a></b> <a href="https://github.com/cngpu/cngpu.github.io/stargazers"><img align="center" alt="CNGPU website repository stars" src="https://img.shields.io/github/stars/cngpu/cngpu.github.io?style=flat&amp;label=Site%20Stars&amp;color=24647b"></a><br>Fixed Hygon K500 detection and documented concurrent transcription and dual-card training for CNGPU.<br><a href="https://github.com/cngpu/cngpu-data/blob/main/cards/dcu-k500sm-ai/capabilities.json">Hardware results</a> · <a href="https://github.com/cngpu/cngpu-kit/pull/1">Device detection fix</a></td>
+</tr>
+</table>
+
 #### Interactive applications
 
 <table>
@@ -30,19 +43,6 @@ I like turning research ideas into tools people can use. I’m especially curiou
 <tr>
 <td width="49%"><a href="https://github.com/tyui99/hygon-k500-infra"><img src="assets/hygon.svg" width="400" alt="Hygon K500 Infra"></a></td>
 <td><b><a href="https://github.com/tyui99/hygon-k500-infra">Hygon K500 Infra</a></b><br>Training and inference on Hygon K500SM_AI, from speech recognition and deterministic kernels to dual-card communication.<br><a href="https://github.com/tyui99/hygon-k500-infra/blob/main/docs/reproduction.md">Setup</a> · <a href="https://github.com/tyui99/hygon-k500-infra/blob/main/results/README.md">Measurements</a></td>
-</tr>
-</table>
-
-#### Open-source contributions
-
-<table>
-<tr>
-<td width="49%"><a href="https://github.com/sgl-project/sglang-omni"><img src="assets/sglang-omni.svg" width="400" alt="SGLang-Omni"></a></td>
-<td><b><a href="https://github.com/sgl-project/sglang-omni">SGLang-Omni</a></b> <a href="https://github.com/sgl-project/sglang-omni/stargazers"><img align="center" alt="SGLang-Omni upstream stars" src="https://img.shields.io/github/stars/sgl-project/sglang-omni?style=flat&amp;label=Stars&amp;color=24647b"></a><br>Improved SGLive browser actions, microphone cleanup and macOS screenshot timeouts.<br><a href="https://github.com/tyui99/sglang-omni">Development fork</a></td>
-</tr>
-<tr>
-<td width="49%"><a href="https://github.com/tyui99/cngpu-data"><img src="assets/cngpu.svg" width="400" alt="CNGPU"></a></td>
-<td><b><a href="https://github.com/cngpu">CNGPU</a></b><br>Fixed Hygon K500 detection and documented ASR deployment and dual-card training.<br><a href="https://github.com/tyui99/cngpu-data">Data fork</a> · <a href="https://github.com/tyui99/cngpu-kit">Tooling fork</a></td>
 </tr>
 </table>
 

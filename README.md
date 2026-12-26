@@ -7,6 +7,19 @@
 
 🎵 喜欢方大同，也爱唱歌。是库里的球迷，平时打篮球和乒乓球。
 
+#### 社区贡献
+
+<table>
+<tr>
+<td width="49%"><a href="https://github.com/sgl-project/sglang-omni"><img src="assets/sglang-omni.svg" width="400" alt="SGLang-Omni"></a></td>
+<td><b><a href="https://github.com/sgl-project/sglang-omni">SGLang-Omni</a></b> <a href="https://github.com/sgl-project/sglang-omni/stargazers"><img align="center" alt="SGLang-Omni upstream stars" src="https://img.shields.io/github/stars/sgl-project/sglang-omni?style=flat&amp;label=Stars&amp;color=24647b"></a><br>改进 SGLive 浏览器操作，修复麦克风释放和 macOS 截屏超时问题。<br><a href="https://github.com/tyui99/sglang-omni">开发 fork</a></td>
+</tr>
+<tr>
+<td width="49%"><a href="https://github.com/cngpu/cngpu-data"><img src="assets/cngpu.svg" width="400" alt="CNGPU"></a></td>
+<td><b><a href="https://github.com/cngpu">CNGPU</a></b> <a href="https://github.com/cngpu/cngpu.github.io/stargazers"><img align="center" alt="CNGPU website repository stars" src="https://img.shields.io/github/stars/cngpu/cngpu.github.io?style=flat&amp;label=%E5%AE%98%E7%BD%91%20Stars&amp;color=24647b"></a><br>为国产 GPU 开源社区补齐海光 K500 的设备识别、并发转录和双卡训练验证。<br><a href="https://github.com/cngpu/cngpu-data/blob/main/cards/dcu-k500sm-ai/capabilities.json">海光实测</a> · <a href="https://github.com/cngpu/cngpu-kit/pull/1">设备识别修复</a></td>
+</tr>
+</table>
+
 #### 交互应用
 
 <table>
@@ -30,19 +43,6 @@
 <tr>
 <td width="49%"><a href="https://github.com/tyui99/hygon-k500-infra"><img src="assets/hygon.svg" width="400" alt="Hygon K500 Infra"></a></td>
 <td><b><a href="https://github.com/tyui99/hygon-k500-infra">Hygon K500 Infra</a></b><br>海光 K500SM_AI 训推实验。以语音识别为起点，研究并发精度、确定性算子、双卡通信和训练优化。<br><a href="https://github.com/tyui99/hygon-k500-infra/blob/main/docs/reproduction.md">复现</a> · <a href="https://github.com/tyui99/hygon-k500-infra/blob/main/results/README.md">实测数据</a></td>
-</tr>
-</table>
-
-#### 社区贡献
-
-<table>
-<tr>
-<td width="49%"><a href="https://github.com/sgl-project/sglang-omni"><img src="assets/sglang-omni.svg" width="400" alt="SGLang-Omni"></a></td>
-<td><b><a href="https://github.com/sgl-project/sglang-omni">SGLang-Omni</a></b> <a href="https://github.com/sgl-project/sglang-omni/stargazers"><img align="center" alt="SGLang-Omni upstream stars" src="https://img.shields.io/github/stars/sgl-project/sglang-omni?style=flat&amp;label=Stars&amp;color=24647b"></a><br>改进 SGLive 浏览器操作，修复麦克风释放和 macOS 截屏超时问题。<br><a href="https://github.com/tyui99/sglang-omni">开发 fork</a></td>
-</tr>
-<tr>
-<td width="49%"><a href="https://github.com/tyui99/cngpu-data"><img src="assets/cngpu.svg" width="400" alt="CNGPU"></a></td>
-<td><b><a href="https://github.com/cngpu">CNGPU</a></b><br>修复海光 K500 设备识别，贡献语音识别部署与双卡训练实测记录。<br><a href="https://github.com/tyui99/cngpu-data">数据 fork</a> · <a href="https://github.com/tyui99/cngpu-kit">工具 fork</a></td>
 </tr>
 </table>
 
