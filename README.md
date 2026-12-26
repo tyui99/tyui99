@@ -12,11 +12,11 @@ I like turning research ideas into tools people can use. I’m especially curiou
 <table>
 <tr>
 <td width="49%"><a href="https://github.com/sgl-project/sglang-omni"><img src="assets/sglang-omni.svg" width="400" alt="SGLang-Omni"></a></td>
-<td><b><a href="https://github.com/sgl-project/sglang-omni">SGLang-Omni</a></b><!-- stars:sgl-project/sglang-omni --> &nbsp;<sub><a href="https://github.com/sgl-project/sglang-omni/stargazers"><img src="assets/stars/2.5k.svg" alt="2.5k stars" height="16"></a></sub><!-- /stars --><br>A high-performance runtime for serving multimodal and speech models, from transcription and speech synthesis to real-time, full-duplex conversations.<br><a href="https://sgl-project.github.io/sglang-omni/">Documentation</a> · <a href="https://github.com/sgl-project/sglang-omni">Source code</a></td>
+<td><b><a href="https://github.com/sgl-project/sglang-omni">SGLang-Omni</a></b><!-- stars:sgl-project/sglang-omni --> &nbsp;<sub><a href="https://github.com/sgl-project/sglang-omni/stargazers"><img src="assets/star-counts/2.5k.svg" alt="2.5k stars" height="16"></a></sub><!-- /stars --><br>A high-performance runtime for serving multimodal and speech models, from transcription and speech synthesis to real-time, full-duplex conversations.<br><a href="https://sgl-project.github.io/sglang-omni/">Documentation</a> · <a href="https://github.com/sgl-project/sglang-omni">Source code</a></td>
 </tr>
 <tr>
 <td width="49%"><a href="https://github.com/cngpu/cngpu-data"><img src="assets/cngpu.svg" width="400" alt="CNGPU"></a></td>
-<td><b><a href="https://github.com/cngpu">CNGPU</a></b><!-- stars:cngpu/cngpu.github.io --> &nbsp;<sub><a href="https://github.com/cngpu/cngpu.github.io/stargazers"><img src="assets/stars/16.svg" alt="16 stars" height="16"></a></sub><!-- /stars --><br>An open-source community that helps developers run AI models on Chinese accelerators through optimized kernels, framework integrations and hardware benchmarks.<br><a href="https://cngpu.org">Community website</a> · <a href="https://github.com/cngpu/cngpu-data">Hardware database</a></td>
+<td><b><a href="https://github.com/cngpu">CNGPU</a></b><!-- stars:cngpu/cngpu.github.io --> &nbsp;<sub><a href="https://github.com/cngpu/cngpu.github.io/stargazers"><img src="assets/star-counts/16.svg" alt="16 stars" height="16"></a></sub><!-- /stars --><br>An open-source community that helps developers run AI models on Chinese accelerators through optimized kernels, framework integrations and hardware benchmarks.<br><a href="https://cngpu.org">Community website</a> · <a href="https://github.com/cngpu/cngpu-data">Hardware database</a></td>
 </tr>
 </table>
 

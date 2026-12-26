@@ -12,11 +12,11 @@
 <table>
 <tr>
 <td width="49%"><a href="https://github.com/sgl-project/sglang-omni"><img src="assets/sglang-omni.svg" width="400" alt="SGLang-Omni"></a></td>
-<td><b><a href="https://github.com/sgl-project/sglang-omni">SGLang-Omni</a></b><!-- stars:sgl-project/sglang-omni --> &nbsp;<sub><a href="https://github.com/sgl-project/sglang-omni/stargazers"><img src="assets/stars/2.5k.svg" alt="2.5k stars" height="16"></a></sub><!-- /stars --><br>面向多模态与语音模型的高性能推理框架，支持语音识别、语音合成和实时全双工对话。<br><a href="https://sgl-project.github.io/sglang-omni/">官方文档</a> · <a href="https://github.com/sgl-project/sglang-omni">源代码</a></td>
+<td><b><a href="https://github.com/sgl-project/sglang-omni">SGLang-Omni</a></b><!-- stars:sgl-project/sglang-omni --> &nbsp;<sub><a href="https://github.com/sgl-project/sglang-omni/stargazers"><img src="assets/star-counts/2.5k.svg" alt="2.5k stars" height="16"></a></sub><!-- /stars --><br>面向多模态与语音模型的高性能推理框架，支持语音识别、语音合成和实时全双工对话。<br><a href="https://sgl-project.github.io/sglang-omni/">官方文档</a> · <a href="https://github.com/sgl-project/sglang-omni">源代码</a></td>
 </tr>
 <tr>
 <td width="49%"><a href="https://github.com/cngpu/cngpu-data"><img src="assets/cngpu.svg" width="400" alt="CNGPU"></a></td>
-<td><b><a href="https://github.com/cngpu">CNGPU</a></b><!-- stars:cngpu/cngpu.github.io --> &nbsp;<sub><a href="https://github.com/cngpu/cngpu.github.io/stargazers"><img src="assets/stars/16.svg" alt="16 stars" height="16"></a></sub><!-- /stars --><br>面向国产 AI 加速卡的开源社区，通过算子优化、框架适配和真机评测，帮助开发者在不同硬件上部署模型。<br><a href="https://cngpu.org">社区官网</a> · <a href="https://github.com/cngpu/cngpu-data">硬件数据库</a></td>
+<td><b><a href="https://github.com/cngpu">CNGPU</a></b><!-- stars:cngpu/cngpu.github.io --> &nbsp;<sub><a href="https://github.com/cngpu/cngpu.github.io/stargazers"><img src="assets/star-counts/16.svg" alt="16 stars" height="16"></a></sub><!-- /stars --><br>面向国产 AI 加速卡的开源社区，通过算子优化、框架适配和真机评测，帮助开发者在不同硬件上部署模型。<br><a href="https://cngpu.org">社区官网</a> · <a href="https://github.com/cngpu/cngpu-data">硬件数据库</a></td>
 </tr>
 </table>
 

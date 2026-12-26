@@ -7,7 +7,7 @@ from urllib.request import Request, urlopen
 
 slot = re.compile(r'<!-- stars:([\w.-]+/[\w.-]+) -->.*?<!-- /stars -->')
 counts = {}
-icons = Path('assets/stars')
+icons = Path('assets/star-counts')
 icons.mkdir(exist_ok=True)
 used = set()
 
