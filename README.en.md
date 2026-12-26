@@ -11,18 +11,12 @@ I like turning research ideas into tools people can use. I’m especially curiou
 
 <table>
 <tr>
-<td width="50%" valign="top">
-<a href="https://github.com/sgl-project/sglang-omni"><img src="assets/sglang-omni.svg" width="400" alt="SGLang-Omni"></a>
-<p><b><a href="https://github.com/sgl-project/sglang-omni">SGLang-Omni</a></b><!-- stars:sgl-project/sglang-omni -->&nbsp; <sub>Upstream ☆ 2.5k</sub><!-- /stars --></p>
-<p>Improved SGLive desktop controls, microphone cleanup and macOS screen capture.</p>
-<sub><a href="https://github.com/tyui99/sglang-omni">Development fork ↗</a></sub>
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/cngpu/cngpu-data"><img src="assets/cngpu.svg" width="400" alt="CNGPU"></a>
-<p><b><a href="https://github.com/cngpu">CNGPU</a></b><!-- stars:cngpu/cngpu.github.io -->&nbsp; <sub>Website ☆ 16</sub><!-- /stars --></p>
-<p>Fixed Hygon K500 detection and documented concurrent ASR and dual-card training.</p>
-<sub><a href="https://github.com/cngpu/cngpu-data/blob/main/cards/dcu-k500sm-ai/capabilities.json">Hardware results</a> · <a href="https://github.com/cngpu/cngpu-kit/pull/1">Device detection fix</a></sub>
-</td>
+<td width="49%"><a href="https://github.com/sgl-project/sglang-omni"><img src="assets/sglang-omni.svg" width="400" alt="SGLang-Omni"></a></td>
+<td><b><a href="https://github.com/sgl-project/sglang-omni">SGLang-Omni</a></b><!-- stars:sgl-project/sglang-omni --> &nbsp;<a href="https://github.com/sgl-project/sglang-omni/stargazers">★&nbsp;2.5k</a><!-- /stars --><br>Improved SGLive desktop controls, microphone cleanup and macOS screen capture.<br><a href="https://github.com/tyui99/sglang-omni">Development fork ↗</a></td>
+</tr>
+<tr>
+<td width="49%"><a href="https://github.com/cngpu/cngpu-data"><img src="assets/cngpu.svg" width="400" alt="CNGPU"></a></td>
+<td><b><a href="https://github.com/cngpu">CNGPU</a></b><!-- stars:cngpu/cngpu.github.io --> &nbsp;<a href="https://github.com/cngpu/cngpu.github.io/stargazers">★&nbsp;16</a><!-- /stars --><br>Fixed Hygon K500 detection and documented concurrent ASR and dual-card training.<br><a href="https://github.com/cngpu/cngpu-data/blob/main/cards/dcu-k500sm-ai/capabilities.json">Hardware results</a> · <a href="https://github.com/cngpu/cngpu-kit/pull/1">Device detection fix</a></td>
 </tr>
 </table>
 

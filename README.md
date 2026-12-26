@@ -11,18 +11,12 @@
 
 <table>
 <tr>
-<td width="50%" valign="top">
-<a href="https://github.com/sgl-project/sglang-omni"><img src="assets/sglang-omni.svg" width="400" alt="SGLang-Omni"></a>
-<p><b><a href="https://github.com/sgl-project/sglang-omni">SGLang-Omni</a></b><!-- stars:sgl-project/sglang-omni -->&nbsp; <sub>上游 ☆ 2.5k</sub><!-- /stars --></p>
-<p>改进 SGLive 的桌面操作，修复断连后麦克风仍被占用和 macOS 截屏超时的问题。</p>
-<sub><a href="https://github.com/tyui99/sglang-omni">开发仓库 ↗</a></sub>
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/cngpu/cngpu-data"><img src="assets/cngpu.svg" width="400" alt="CNGPU"></a>
-<p><b><a href="https://github.com/cngpu">CNGPU</a></b><!-- stars:cngpu/cngpu.github.io -->&nbsp; <sub>官网 ☆ 16</sub><!-- /stars --></p>
-<p>修复海光 K500 设备识别，记录并发语音转录与双卡训练的实测结果。</p>
-<sub><a href="https://github.com/cngpu/cngpu-data/blob/main/cards/dcu-k500sm-ai/capabilities.json">海光实测</a> · <a href="https://github.com/cngpu/cngpu-kit/pull/1">设备识别修复</a></sub>
-</td>
+<td width="49%"><a href="https://github.com/sgl-project/sglang-omni"><img src="assets/sglang-omni.svg" width="400" alt="SGLang-Omni"></a></td>
+<td><b><a href="https://github.com/sgl-project/sglang-omni">SGLang-Omni</a></b><!-- stars:sgl-project/sglang-omni --> &nbsp;<a href="https://github.com/sgl-project/sglang-omni/stargazers">★&nbsp;2.5k</a><!-- /stars --><br>改进 SGLive 的桌面操作，修复断连后麦克风仍被占用和 macOS 截屏超时的问题。<br><a href="https://github.com/tyui99/sglang-omni">开发仓库 ↗</a></td>
+</tr>
+<tr>
+<td width="49%"><a href="https://github.com/cngpu/cngpu-data"><img src="assets/cngpu.svg" width="400" alt="CNGPU"></a></td>
+<td><b><a href="https://github.com/cngpu">CNGPU</a></b><!-- stars:cngpu/cngpu.github.io --> &nbsp;<a href="https://github.com/cngpu/cngpu.github.io/stargazers">★&nbsp;16</a><!-- /stars --><br>修复海光 K500 设备识别，记录并发语音转录与双卡训练的实测结果。<br><a href="https://github.com/cngpu/cngpu-data/blob/main/cards/dcu-k500sm-ai/capabilities.json">海光实测</a> · <a href="https://github.com/cngpu/cngpu-kit/pull/1">设备识别修复</a></td>
 </tr>
 </table>
 

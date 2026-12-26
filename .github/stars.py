@@ -21,12 +21,7 @@ def render(match):
     link = ''
     if count > 10:
         number = f'{count / 1000:.1f}k' if count >= 1000 else str(count)
-        label = ''
-        if repo == 'cngpu/cngpu.github.io':
-            label = '官网 ' if page.name == 'README.md' else 'Website '
-        elif repo == 'sgl-project/sglang-omni':
-            label = '上游 ' if page.name == 'README.md' else 'Upstream '
-        link = f'&nbsp; <sub>{label}☆ {number}</sub>'
+        link = f' &nbsp;<a href="https://github.com/{repo}/stargazers">★&nbsp;{number}</a>'
     return f'<!-- stars:{repo} -->{link}<!-- /stars -->'
 
 
