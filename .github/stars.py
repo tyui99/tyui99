@@ -26,7 +26,7 @@ def render(match):
             label = '官网 ' if page.name == 'README.md' else 'Website '
         elif repo == 'sgl-project/sglang-omni':
             label = '上游 ' if page.name == 'README.md' else 'Upstream '
-        link = f' · <a href="https://github.com/{repo}/stargazers">{label}★ {number}</a>'
+        link = f'&nbsp; <sub>{label}☆ {number}</sub>'
     return f'<!-- stars:{repo} -->{link}<!-- /stars -->'
 
 
