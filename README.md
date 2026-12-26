@@ -12,11 +12,11 @@
 <table>
 <tr>
 <td width="49%"><a href="https://github.com/sgl-project/sglang-omni"><img src="assets/sglang-omni.svg" width="400" alt="SGLang-Omni"></a></td>
-<td><b><a href="https://github.com/sgl-project/sglang-omni">SGLang-Omni</a></b><!-- stars:sgl-project/sglang-omni --> &nbsp;<a href="https://github.com/sgl-project/sglang-omni/stargazers">★&nbsp;2.5k</a><!-- /stars --><br>改进 SGLive 的桌面操作，修复断连后麦克风仍被占用和 macOS 截屏超时的问题。<br><a href="https://github.com/tyui99/sglang-omni">开发仓库 ↗</a></td>
+<td><b><a href="https://github.com/sgl-project/sglang-omni">SGLang-Omni</a></b><!-- stars:sgl-project/sglang-omni --> &nbsp;<a href="https://github.com/sgl-project/sglang-omni/stargazers"><img src="assets/stars/2.5k.svg" alt="2.5k stars" height="16"></a><!-- /stars --><br>参与实时多模态推理与 SGLive 桌面适配，关注 macOS、Linux 和国产卡。<br><a href="https://github.com/tyui99/sglang-omni">开发仓库 ↗</a></td>
 </tr>
 <tr>
 <td width="49%"><a href="https://github.com/cngpu/cngpu-data"><img src="assets/cngpu.svg" width="400" alt="CNGPU"></a></td>
-<td><b><a href="https://github.com/cngpu">CNGPU</a></b><!-- stars:cngpu/cngpu.github.io --> &nbsp;<a href="https://github.com/cngpu/cngpu.github.io/stargazers">★&nbsp;16</a><!-- /stars --><br>修复海光 K500 设备识别，记录并发语音转录与双卡训练的实测结果。<br><a href="https://github.com/cngpu/cngpu-data/blob/main/cards/dcu-k500sm-ai/capabilities.json">海光实测</a> · <a href="https://github.com/cngpu/cngpu-kit/pull/1">设备识别修复</a></td>
+<td><b><a href="https://github.com/cngpu">CNGPU</a></b><!-- stars:cngpu/cngpu.github.io --> &nbsp;<a href="https://github.com/cngpu/cngpu.github.io/stargazers"><img src="assets/stars/16.svg" alt="16 stars" height="16"></a><!-- /stars --><br>参与国产 GPU 开源基础设施社区，整理海光设备的实机验证与复现入口。<br><a href="https://github.com/cngpu/cngpu-data/blob/main/cards/dcu-k500sm-ai/capabilities.json">海光实测</a> · <a href="https://github.com/cngpu/cngpu-kit/pull/1">设备识别修复</a></td>
 </tr>
 </table>
 

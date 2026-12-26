@@ -12,11 +12,11 @@ I like turning research ideas into tools people can use. I’m especially curiou
 <table>
 <tr>
 <td width="49%"><a href="https://github.com/sgl-project/sglang-omni"><img src="assets/sglang-omni.svg" width="400" alt="SGLang-Omni"></a></td>
-<td><b><a href="https://github.com/sgl-project/sglang-omni">SGLang-Omni</a></b><!-- stars:sgl-project/sglang-omni --> &nbsp;<a href="https://github.com/sgl-project/sglang-omni/stargazers">★&nbsp;2.5k</a><!-- /stars --><br>Improved SGLive desktop controls, microphone cleanup and macOS screen capture.<br><a href="https://github.com/tyui99/sglang-omni">Development fork ↗</a></td>
+<td><b><a href="https://github.com/sgl-project/sglang-omni">SGLang-Omni</a></b><!-- stars:sgl-project/sglang-omni --> &nbsp;<a href="https://github.com/sgl-project/sglang-omni/stargazers"><img src="assets/stars/2.5k.svg" alt="2.5k stars" height="16"></a><!-- /stars --><br>Real-time multimodal serving and SGLive desktop integration, focusing on macOS, Linux and domestic accelerators.<br><a href="https://github.com/tyui99/sglang-omni">Development fork ↗</a></td>
 </tr>
 <tr>
 <td width="49%"><a href="https://github.com/cngpu/cngpu-data"><img src="assets/cngpu.svg" width="400" alt="CNGPU"></a></td>
-<td><b><a href="https://github.com/cngpu">CNGPU</a></b><!-- stars:cngpu/cngpu.github.io --> &nbsp;<a href="https://github.com/cngpu/cngpu.github.io/stargazers">★&nbsp;16</a><!-- /stars --><br>Fixed Hygon K500 detection and documented concurrent ASR and dual-card training.<br><a href="https://github.com/cngpu/cngpu-data/blob/main/cards/dcu-k500sm-ai/capabilities.json">Hardware results</a> · <a href="https://github.com/cngpu/cngpu-kit/pull/1">Device detection fix</a></td>
+<td><b><a href="https://github.com/cngpu">CNGPU</a></b><!-- stars:cngpu/cngpu.github.io --> &nbsp;<a href="https://github.com/cngpu/cngpu.github.io/stargazers"><img src="assets/stars/16.svg" alt="16 stars" height="16"></a><!-- /stars --><br>Community work on domestic GPU infrastructure, documenting hardware validation and reproduction paths for Hygon DCUs.<br><a href="https://github.com/cngpu/cngpu-data/blob/main/cards/dcu-k500sm-ai/capabilities.json">Hardware results</a> · <a href="https://github.com/cngpu/cngpu-kit/pull/1">Device detection fix</a></td>
 </tr>
 </table>
 
