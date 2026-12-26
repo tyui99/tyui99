@@ -12,7 +12,7 @@
 <table>
 <tr>
 <td width="49%"><a href="https://github.com/tyui99/SceneSync"><img src="assets/scenesync.webp" width="400" alt="SceneSync"></a></td>
-<td><b><a href="https://github.com/tyui99/SceneSync">SceneSync</a></b><br>通过智能眼镜共享第一视角，让 AI 帮现场与远端团队实时协作、交接任务。<br><a href="https://tyui99.github.io/SceneSync/">在线体验</a> · <a href="https://www.bilibili.com/video/BV12NCyzfEof/">43 秒实录</a></td>
+<td><b><a href="https://github.com/tyui99/SceneSync">SceneSync</a></b> <a href="https://github.com/tyui99/SceneSync/stargazers"><img align="center" alt="SceneSync stars" src="https://img.shields.io/github/stars/tyui99/SceneSync?style=flat&amp;label=Stars&amp;color=24647b"></a><br>通过智能眼镜共享第一视角，让 AI 帮现场与远端团队实时协作、交接任务。<br><a href="https://tyui99.github.io/SceneSync/">在线体验</a> · <a href="https://www.bilibili.com/video/BV12NCyzfEof/">43 秒实录</a></td>
 </tr>
 <tr>
 <td width="49%"><a href="https://github.com/tyui99/Glimiboo"><img src="assets/glimiboo.svg" width="400" alt="Glimiboo"></a></td>
@@ -37,12 +37,12 @@
 
 <table>
 <tr>
-<td width="49%"><a href="https://github.com/tyui99/sglang-omni"><img src="assets/sglang-omni.svg" width="400" alt="SGLang-Omni"></a></td>
-<td><b><a href="https://github.com/sgl-project/sglang-omni">SGLang-Omni</a></b> <a href="https://github.com/sgl-project/sglang-omni/stargazers"><img align="center" alt="SGLang-Omni upstream stars" src="https://img.shields.io/github/stars/sgl-project/sglang-omni?style=flat&amp;label=Stars&amp;color=24647b"></a><br>改进 SGLive 浏览器操作，修复麦克风释放和 macOS 截屏超时问题。<br><a href="https://github.com/search?type=pullrequests&amp;q=is%3Apr+is%3Amerged+author%3Atyui99+repo%3Asgl-project%2Fsglang-omni"><b>已合入 10 个 PR</b></a> · <a href="https://github.com/tyui99/sglang-omni">开发 fork</a></td>
+<td width="49%"><a href="https://github.com/sgl-project/sglang-omni"><img src="assets/sglang-omni.svg" width="400" alt="SGLang-Omni"></a></td>
+<td><b><a href="https://github.com/sgl-project/sglang-omni">SGLang-Omni</a></b> <a href="https://github.com/sgl-project/sglang-omni/stargazers"><img align="center" alt="SGLang-Omni upstream stars" src="https://img.shields.io/github/stars/sgl-project/sglang-omni?style=flat&amp;label=Stars&amp;color=24647b"></a><br>改进 SGLive 浏览器操作，修复麦克风释放和 macOS 截屏超时问题。<br><a href="https://github.com/tyui99/sglang-omni">开发 fork</a></td>
 </tr>
 <tr>
 <td width="49%"><a href="https://github.com/tyui99/cngpu-data"><img src="assets/cngpu.svg" width="400" alt="CNGPU"></a></td>
-<td><b><a href="https://github.com/cngpu">CNGPU</a></b><br>修复海光 K500 设备识别，贡献语音识别部署与双卡训练实测记录。<br><a href="https://github.com/search?type=pullrequests&amp;q=is%3Apr+is%3Amerged+author%3Atyui99+org%3Acngpu"><b>已合入 8 个 PR</b></a> · <a href="https://github.com/tyui99/cngpu-data">数据 fork</a> · <a href="https://github.com/tyui99/cngpu-kit">工具 fork</a></td>
+<td><b><a href="https://github.com/cngpu">CNGPU</a></b><br>修复海光 K500 设备识别，贡献语音识别部署与双卡训练实测记录。<br><a href="https://github.com/tyui99/cngpu-data">数据 fork</a> · <a href="https://github.com/tyui99/cngpu-kit">工具 fork</a></td>
 </tr>
 </table>
 
