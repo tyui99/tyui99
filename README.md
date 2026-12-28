@@ -16,7 +16,7 @@ I like turning research ideas into tools people can use. I’m especially curiou
 </tr>
 <tr>
 <td width="49%"><a href="https://github.com/cngpu/cngpu-data"><img src="assets/cngpu.svg" width="400" alt="CNGPU"></a></td>
-<td><b><a href="https://github.com/cngpu">CNGPU</a></b><!-- stars:cngpu/cngpu.github.io --> &nbsp;<sub><a href="https://github.com/cngpu/cngpu.github.io/stargazers"><img src="assets/star-counts/16.svg" alt="16 stars" height="16"></a></sub><!-- /stars --><br>An open-source community that helps developers run AI models on Chinese accelerators through optimized kernels, framework integrations and hardware benchmarks.<br><a href="https://cngpu.org">Community website</a> · <a href="https://github.com/cngpu/cngpu-data">Hardware database</a></td>
+<td><b><a href="https://github.com/cngpu">CNGPU</a></b><!-- stars:cngpu/cngpu.github.io --> &nbsp;<sub><a href="https://github.com/cngpu/cngpu.github.io/stargazers"><img src="assets/star-counts/17.svg" alt="17 stars" height="16"></a></sub><!-- /stars --><br>An open-source community that helps developers run AI models on Chinese accelerators through optimized kernels, framework integrations and hardware benchmarks.<br><a href="https://cngpu.org">Community website</a> · <a href="https://github.com/cngpu/cngpu-data">Hardware database</a></td>
 </tr>
 </table>
 
