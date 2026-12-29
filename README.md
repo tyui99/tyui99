@@ -11,16 +11,8 @@ I like turning research ideas into tools people can use. I’m especially curiou
 
 <table>
 <tr>
-<td width="49%"><a href="https://github.com/alibaba/MNN"><img src="assets/mnn.svg" width="400" alt="MNN"></a></td>
-<td><b><a href="https://github.com/alibaba/MNN">MNN</a></b><!-- stars:alibaba/MNN --> &nbsp;<sub><a href="https://github.com/alibaba/MNN/stargazers"><img src="assets/star-counts/16.9k.svg" alt="16.9k stars" height="16"></a></sub><!-- /stars --><br>Alibaba’s lightweight inference engine runs neural networks and language models locally on phones and other edge devices.<br><a href="https://mnn-docs.readthedocs.io/en/latest/">Documentation</a> · <a href="https://github.com/alibaba/MNN">Source code</a></td>
-</tr>
-<tr>
 <td width="49%"><a href="https://github.com/sgl-project/sglang-omni"><img src="assets/sglang-omni.svg" width="400" alt="SGLang-Omni"></a></td>
 <td><b><a href="https://github.com/sgl-project/sglang-omni">SGLang-Omni</a></b><!-- stars:sgl-project/sglang-omni --> &nbsp;<sub><a href="https://github.com/sgl-project/sglang-omni/stargazers"><img src="assets/star-counts/2.5k.svg" alt="2.5k stars" height="16"></a></sub><!-- /stars --><br>A high-performance runtime for serving multimodal and speech models, from transcription and speech synthesis to real-time, full-duplex conversations.<br><a href="https://sgl-project.github.io/sglang-omni/">Documentation</a> · <a href="https://github.com/sgl-project/sglang-omni">Source code</a></td>
-</tr>
-<tr>
-<td width="49%"><a href="https://github.com/istupakov/onnx-asr"><img src="assets/onnx-asr.svg" width="400" alt="onnx-asr"></a></td>
-<td><b><a href="https://github.com/istupakov/onnx-asr">onnx-asr</a></b><!-- stars:istupakov/onnx-asr --> &nbsp;<sub><a href="https://github.com/istupakov/onnx-asr/stargazers"><img src="assets/star-counts/406.svg" alt="406 stars" height="16"></a></sub><!-- /stars --><br>A lightweight Python library for transcribing speech locally using ONNX models, including Whisper and Parakeet.<br><a href="https://istupakov.github.io/onnx-asr/">Documentation</a> · <a href="https://github.com/istupakov/onnx-asr">Source code</a></td>
 </tr>
 <tr>
 <td width="49%"><a href="https://github.com/cngpu/cngpu-data"><img src="assets/cngpu.svg" width="400" alt="CNGPU"></a></td>
