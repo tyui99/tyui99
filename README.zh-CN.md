@@ -11,8 +11,16 @@
 
 <table>
 <tr>
+<td width="49%"><a href="https://github.com/alibaba/MNN"><img src="assets/mnn.svg" width="400" alt="MNN"></a></td>
+<td><b><a href="https://github.com/alibaba/MNN">MNN</a></b><!-- stars:alibaba/MNN --> &nbsp;<sub><a href="https://github.com/alibaba/MNN/stargazers"><img src="assets/star-counts/16.9k.svg" alt="16.9k stars" height="16"></a></sub><!-- /stars --><br>阿里的轻量推理引擎，让手机等边缘设备在本地运行神经网络和大语言模型。<br><a href="https://mnn-docs.readthedocs.io/en/latest/">官方文档</a> · <a href="https://github.com/alibaba/MNN">源代码</a></td>
+</tr>
+<tr>
 <td width="49%"><a href="https://github.com/sgl-project/sglang-omni"><img src="assets/sglang-omni.svg" width="400" alt="SGLang-Omni"></a></td>
 <td><b><a href="https://github.com/sgl-project/sglang-omni">SGLang-Omni</a></b><!-- stars:sgl-project/sglang-omni --> &nbsp;<sub><a href="https://github.com/sgl-project/sglang-omni/stargazers"><img src="assets/star-counts/2.5k.svg" alt="2.5k stars" height="16"></a></sub><!-- /stars --><br>面向多模态与语音模型的高性能推理框架，支持语音识别、语音合成和实时全双工对话。<br><a href="https://sgl-project.github.io/sglang-omni/">官方文档</a> · <a href="https://github.com/sgl-project/sglang-omni">源代码</a></td>
+</tr>
+<tr>
+<td width="49%"><a href="https://github.com/istupakov/onnx-asr"><img src="assets/onnx-asr.svg" width="400" alt="onnx-asr"></a></td>
+<td><b><a href="https://github.com/istupakov/onnx-asr">onnx-asr</a></b><!-- stars:istupakov/onnx-asr --> &nbsp;<sub><a href="https://github.com/istupakov/onnx-asr/stargazers"><img src="assets/star-counts/406.svg" alt="406 stars" height="16"></a></sub><!-- /stars --><br>轻量级 Python 语音识别库，使用 ONNX 模型在本地转录语音，支持 Whisper 和 Parakeet。<br><a href="https://istupakov.github.io/onnx-asr/">官方文档</a> · <a href="https://github.com/istupakov/onnx-asr">源代码</a></td>
 </tr>
 <tr>
 <td width="49%"><a href="https://github.com/cngpu/cngpu-data"><img src="assets/cngpu.svg" width="400" alt="CNGPU"></a></td>
