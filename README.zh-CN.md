@@ -16,7 +16,7 @@
 </tr>
 <tr>
 <td width="49%"><a href="https://github.com/cngpu/cngpu-data"><img src="assets/cngpu.svg" width="400" alt="CNGPU"></a></td>
-<td><b><a href="https://github.com/cngpu">CNGPU</a></b><!-- stars:cngpu/cngpu.github.io --> &nbsp;<sub><a href="https://github.com/cngpu/cngpu.github.io/stargazers"><img src="assets/star-counts/17.svg" alt="17 stars" height="16"></a></sub><!-- /stars --><br>面向国产 AI 加速卡的开源社区，通过算子优化、框架适配和真机评测，帮助开发者在不同硬件上部署模型。<br><a href="https://cngpu.org">社区官网</a> · <a href="https://github.com/cngpu/cngpu-data">硬件数据库</a></td>
+<td><b><a href="https://github.com/cngpu">CNGPU</a></b><!-- stars:cngpu/cngpu.github.io --> &nbsp;<sub><a href="https://github.com/cngpu/cngpu.github.io/stargazers"><img src="assets/star-counts/18.svg" alt="18 stars" height="16"></a></sub><!-- /stars --><br>面向国产 AI 加速卡的开源社区，通过算子优化、框架适配和真机评测，帮助开发者在不同硬件上部署模型。<br><a href="https://cngpu.org">社区官网</a> · <a href="https://github.com/cngpu/cngpu-data">硬件数据库</a></td>
 </tr>
 </table>
 
