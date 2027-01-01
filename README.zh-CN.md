@@ -12,7 +12,7 @@
 <table>
 <tr>
 <td width="49%"><a href="https://github.com/sgl-project/sglang-omni"><img src="assets/sglang-omni.svg" width="400" alt="SGLang-Omni"></a></td>
-<td><b><a href="https://github.com/sgl-project/sglang-omni">SGLang-Omni</a></b><!-- stars:sgl-project/sglang-omni --> &nbsp;<sub><a href="https://github.com/sgl-project/sglang-omni/stargazers"><img src="assets/star-counts/2.5k.svg" alt="2.5k stars" height="16"></a></sub><!-- /stars --><br>面向多模态与语音模型的高性能推理框架，支持语音识别、语音合成和实时全双工对话。<br><a href="https://sgl-project.github.io/sglang-omni/">官方文档</a> · <a href="https://github.com/sgl-project/sglang-omni">源代码</a></td>
+<td><b><a href="https://github.com/sgl-project/sglang-omni">SGLang-Omni</a></b><!-- stars:sgl-project/sglang-omni --> &nbsp;<sub><a href="https://github.com/sgl-project/sglang-omni/stargazers"><img src="assets/star-counts/2.6k.svg" alt="2.6k stars" height="16"></a></sub><!-- /stars --><br>面向多模态与语音模型的高性能推理框架，支持语音识别、语音合成和实时全双工对话。<br><a href="https://sgl-project.github.io/sglang-omni/">官方文档</a> · <a href="https://github.com/sgl-project/sglang-omni">源代码</a></td>
 </tr>
 <tr>
 <td width="49%"><a href="https://github.com/cngpu/cngpu-data"><img src="assets/cngpu.svg" width="400" alt="CNGPU"></a></td>
